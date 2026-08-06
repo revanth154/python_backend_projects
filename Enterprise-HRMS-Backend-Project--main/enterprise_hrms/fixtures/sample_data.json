@@ -1,0 +1,32 @@
+[
+  {
+    "model": "departments.department",
+    "pk": 1,
+    "fields": {
+      "name": "Engineering",
+      "code": "ENG",
+      "manager": null,
+      "description": "Product engineering and platform teams"
+    }
+  },
+  {
+    "model": "departments.department",
+    "pk": 2,
+    "fields": {
+      "name": "Human Resources",
+      "code": "HR",
+      "manager": null,
+      "description": "People operations and HR"
+    }
+  },
+  {
+    "model": "departments.department",
+    "pk": 3,
+    "fields": {
+      "name": "Sales",
+      "code": "SLS",
+      "manager": null,
+      "description": "Sales and business development"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2065",
+    "first_name": "Barbara",
+    "last_name": "Brown",
+    "email": "barbara.brown65@company.com",
+    "phone": "+1555020065",
+    "salary": "47378.00",
+    "joining_date": "2026-03-06",
+    "designation": "HR Coordinator",
+    "department": "Sales",
+    "status": "active"
+}

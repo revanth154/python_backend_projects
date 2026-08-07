@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2066",
+    "first_name": "Nancy",
+    "last_name": "Johnson",
+    "email": "nancy.johnson66@company.com",
+    "phone": "+1555020066",
+    "salary": "47980.00",
+    "joining_date": "2025-10-13",
+    "designation": "Senior Developer",
+    "department": "Marketing",
+    "status": "active"
+}

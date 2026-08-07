@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2092",
+    "first_name": "Thomas",
+    "last_name": "Lewis",
+    "email": "thomas.lewis92@company.com",
+    "phone": "+1555020092",
+    "salary": "72365.00",
+    "joining_date": "2025-11-04",
+    "designation": "Support Specialist",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2040",
+    "first_name": "John",
+    "last_name": "White",
+    "email": "john.white40@company.com",
+    "phone": "+1555020040",
+    "salary": "69937.00",
+    "joining_date": "2026-05-30",
+    "designation": "UI/UX Designer",
+    "department": "Engineering",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2061",
+    "first_name": "Donna",
+    "last_name": "Smith",
+    "email": "donna.smith61@company.com",
+    "phone": "+1555020061",
+    "salary": "62682.00",
+    "joining_date": "2025-07-06",
+    "designation": "Marketing Associate",
+    "department": "Customer Support",
+    "status": "active"
+}

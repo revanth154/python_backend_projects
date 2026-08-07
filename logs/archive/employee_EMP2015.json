@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2015",
+    "first_name": "Linda",
+    "last_name": "Robinson",
+    "email": "linda.robinson15@company.com",
+    "phone": "+1555020015",
+    "salary": "64878.00",
+    "joining_date": "2026-03-29",
+    "designation": "UI/UX Designer",
+    "department": "Customer Support",
+    "status": "active"
+}

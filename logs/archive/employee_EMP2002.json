@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2002",
+    "first_name": "Mark",
+    "last_name": "Brown",
+    "email": "mark.brown2@company.com",
+    "phone": "+1555020002",
+    "salary": "78710.00",
+    "joining_date": "2026-05-15",
+    "designation": "Sales Executive",
+    "department": "Customer Support",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2000",
+    "first_name": "Mark",
+    "last_name": "Robinson",
+    "email": "mark.robinson0@company.com",
+    "phone": "+1555020000",
+    "salary": "55867.00",
+    "joining_date": "2025-03-24",
+    "designation": "HR Coordinator",
+    "department": "Quality Assurance",
+    "status": "active"
+}

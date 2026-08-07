@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP204",
+    "first_name": "Sai Mohan",
+    "last_name": "Reddy",
+    "email": "saimohan2004@gmail.com",
+    "phone": "1234567891",
+    "salary": "10000.00",
+    "joining_date": "2026-07-09",
+    "designation": "Frontend Developer",
+    "department": "Engineering",
+    "status": "active"
+}

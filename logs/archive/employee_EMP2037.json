@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2037",
+    "first_name": "Elizabeth",
+    "last_name": "Johnson",
+    "email": "elizabeth.johnson37@company.com",
+    "phone": "+1555020037",
+    "salary": "58346.00",
+    "joining_date": "2025-04-05",
+    "designation": "Software Engineer",
+    "department": "Human Resources",
+    "status": "active"
+}

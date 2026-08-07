@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2012",
+    "first_name": "David",
+    "last_name": "Lee",
+    "email": "david.lee12@company.com",
+    "phone": "+1555020012",
+    "salary": "72876.00",
+    "joining_date": "2025-07-18",
+    "designation": "QA Tester",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

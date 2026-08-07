@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2047",
+    "first_name": "John",
+    "last_name": "White",
+    "email": "john.white47@company.com",
+    "phone": "+1555020047",
+    "salary": "58659.00",
+    "joining_date": "2025-07-18",
+    "designation": "Senior Developer",
+    "department": "Engineering",
+    "status": "active"
+}

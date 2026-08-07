@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2041",
+    "first_name": "Michael",
+    "last_name": "Jones",
+    "email": "michael.jones41@company.com",
+    "phone": "+1555020041",
+    "salary": "76595.00",
+    "joining_date": "2026-01-24",
+    "designation": "Sales Executive",
+    "department": "Product Management",
+    "status": "active"
+}

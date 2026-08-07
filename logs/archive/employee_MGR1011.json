@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1011",
+    "first_name": "James",
+    "last_name": "White",
+    "email": "james.white11@company.com",
+    "phone": "+1555010011",
+    "salary": "90750.00",
+    "joining_date": "2025-04-11",
+    "designation": "Department Manager",
+    "department": "Product Management",
+    "status": "active"
+}

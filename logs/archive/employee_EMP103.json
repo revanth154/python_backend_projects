@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP103",
+    "first_name": "Ajay",
+    "last_name": "Sharma",
+    "email": "testemployee@acme.com",
+    "phone": "3456789012",
+    "salary": "50000.00",
+    "joining_date": "2025-03-01",
+    "designation": "Software Engineer",
+    "department": "Engineering",
+    "status": "active"
+}

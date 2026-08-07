@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2016",
+    "first_name": "Mark",
+    "last_name": "Martin",
+    "email": "mark.martin16@company.com",
+    "phone": "+1555020016",
+    "salary": "71253.00",
+    "joining_date": "2025-11-24",
+    "designation": "Legal Counsel",
+    "department": "Human Resources",
+    "status": "active"
+}

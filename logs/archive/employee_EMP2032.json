@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2032",
+    "first_name": "Charles",
+    "last_name": "Moore",
+    "email": "charles.moore32@company.com",
+    "phone": "+1555020032",
+    "salary": "58224.00",
+    "joining_date": "2025-12-16",
+    "designation": "QA Tester",
+    "department": "Marketing",
+    "status": "active"
+}

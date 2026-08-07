@@ -1,0 +1,13 @@
+Django>=6.0
+psycopg2-binary
+Pillow>=10.0.0
+djangorestframework
+djangorestframework-simplejwt
+django-filter
+drf-yasg
+django_celery_beat
+django_celery_results
+reportlab
+openpyxl
+qrcode
+redis

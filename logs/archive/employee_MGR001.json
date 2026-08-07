@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR001",
+    "first_name": "Mark",
+    "last_name": "Green",
+    "email": "manager@company.local",
+    "phone": "1234567892",
+    "salary": "800000.00",
+    "joining_date": "2026-01-01",
+    "designation": "Manager",
+    "department": "Engineering",
+    "status": "active"
+}

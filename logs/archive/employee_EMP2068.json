@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2068",
+    "first_name": "Sandra",
+    "last_name": "Rodriguez",
+    "email": "sandra.rodriguez68@company.com",
+    "phone": "+1555020068",
+    "salary": "64154.00",
+    "joining_date": "2026-01-06",
+    "designation": "HR Coordinator",
+    "department": "Human Resources",
+    "status": "active"
+}

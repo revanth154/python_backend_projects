@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2074",
+    "first_name": "Michael",
+    "last_name": "Wilson",
+    "email": "michael.wilson74@company.com",
+    "phone": "+1555020074",
+    "salary": "54489.00",
+    "joining_date": "2025-05-02",
+    "designation": "HR Coordinator",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2059",
+    "first_name": "Sarah",
+    "last_name": "Lee",
+    "email": "sarah.lee59@company.com",
+    "phone": "+1555020059",
+    "salary": "46428.00",
+    "joining_date": "2026-05-22",
+    "designation": "Software Engineer",
+    "department": "Quality Assurance",
+    "status": "active"
+}

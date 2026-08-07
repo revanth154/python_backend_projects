@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1017",
+    "first_name": "William",
+    "last_name": "Gonzalez",
+    "email": "william.gonzalez17@company.com",
+    "phone": "+1555010017",
+    "salary": "94153.00",
+    "joining_date": "2025-07-13",
+    "designation": "Department Manager",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

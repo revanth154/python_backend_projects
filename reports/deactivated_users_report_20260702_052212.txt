@@ -1,0 +1,7 @@
+DEACTIVATION OF INACTIVE USERS REPORT
+Date: July 02, 2026 at 05:22 AM
+Cutoff Date (180 days ago): January 03, 2026
+Total Users Deactivated: 0
+==================================================
+
+No inactive users found exceeding the 180-day threshold.

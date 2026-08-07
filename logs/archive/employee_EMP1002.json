@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP1002",
+    "first_name": "Ethan",
+    "last_name": "Jones",
+    "email": "ethan.jones2@example.com",
+    "phone": "9148930333",
+    "salary": "69502.00",
+    "joining_date": "2026-06-27",
+    "designation": "Executive",
+    "department": "Marketing",
+    "status": "active"
+}

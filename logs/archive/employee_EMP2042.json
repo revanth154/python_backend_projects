@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2042",
+    "first_name": "Karen",
+    "last_name": "Rodriguez",
+    "email": "karen.rodriguez42@company.com",
+    "phone": "+1555020042",
+    "salary": "56942.00",
+    "joining_date": "2026-02-06",
+    "designation": "Senior Developer",
+    "department": "Human Resources",
+    "status": "active"
+}

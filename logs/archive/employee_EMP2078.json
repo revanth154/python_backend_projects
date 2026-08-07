@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2078",
+    "first_name": "Thomas",
+    "last_name": "Clark",
+    "email": "thomas.clark78@company.com",
+    "phone": "+1555020078",
+    "salary": "63990.00",
+    "joining_date": "2025-06-10",
+    "designation": "Sales Executive",
+    "department": "Human Resources",
+    "status": "active"
+}

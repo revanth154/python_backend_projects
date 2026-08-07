@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2029",
+    "first_name": "Karen",
+    "last_name": "Smith",
+    "email": "karen.smith29@company.com",
+    "phone": "+1555020029",
+    "salary": "60582.00",
+    "joining_date": "2025-11-19",
+    "designation": "Financial Analyst",
+    "department": "Sales",
+    "status": "active"
+}

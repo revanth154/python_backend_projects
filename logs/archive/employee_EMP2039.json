@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2039",
+    "first_name": "Patricia",
+    "last_name": "Moore",
+    "email": "patricia.moore39@company.com",
+    "phone": "+1555020039",
+    "salary": "55360.00",
+    "joining_date": "2025-04-20",
+    "designation": "Support Specialist",
+    "department": "Engineering",
+    "status": "active"
+}

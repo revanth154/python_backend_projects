@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1018",
+    "first_name": "Thomas",
+    "last_name": "Davis",
+    "email": "thomas.davis18@company.com",
+    "phone": "+1555010018",
+    "salary": "96681.00",
+    "joining_date": "2025-07-15",
+    "designation": "Department Manager",
+    "department": "Quality Assurance",
+    "status": "active"
+}

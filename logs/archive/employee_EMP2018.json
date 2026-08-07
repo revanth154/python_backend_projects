@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2018",
+    "first_name": "Betty",
+    "last_name": "Gonzalez",
+    "email": "betty.gonzalez18@company.com",
+    "phone": "+1555020018",
+    "salary": "60897.00",
+    "joining_date": "2025-08-11",
+    "designation": "UI/UX Designer",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

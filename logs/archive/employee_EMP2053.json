@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2053",
+    "first_name": "Karen",
+    "last_name": "White",
+    "email": "karen.white53@company.com",
+    "phone": "+1555020053",
+    "salary": "61001.00",
+    "joining_date": "2025-03-26",
+    "designation": "Support Specialist",
+    "department": "Marketing",
+    "status": "active"
+}

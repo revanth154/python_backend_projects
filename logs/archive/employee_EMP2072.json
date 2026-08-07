@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2072",
+    "first_name": "Sarah",
+    "last_name": "Rodriguez",
+    "email": "sarah.rodriguez72@company.com",
+    "phone": "+1555020072",
+    "salary": "47429.00",
+    "joining_date": "2026-03-07",
+    "designation": "QA Tester",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

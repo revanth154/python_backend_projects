@@ -1,0 +1,12 @@
+{
+    "employee_id": "HR001",
+    "first_name": "Helen",
+    "last_name": "Rose",
+    "email": "hr@company.local",
+    "phone": "1234567891",
+    "salary": "600000.00",
+    "joining_date": "2026-01-01",
+    "designation": "HR Specialist",
+    "department": "Engineering",
+    "status": "active"
+}

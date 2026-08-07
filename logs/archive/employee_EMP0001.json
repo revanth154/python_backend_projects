@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP0001",
+    "first_name": "chris",
+    "last_name": "prat",
+    "email": "chris@abc.in",
+    "phone": "8699455333",
+    "salary": "10000.00",
+    "joining_date": "2026-06-24",
+    "designation": "ADMIN",
+    "department": "Engineering",
+    "status": "active"
+}

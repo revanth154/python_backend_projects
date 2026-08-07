@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1007",
+    "first_name": "Steven",
+    "last_name": "Thomas",
+    "email": "steven.thomas7@company.com",
+    "phone": "+1555010007",
+    "salary": "100286.00",
+    "joining_date": "2024-08-21",
+    "designation": "Department Manager",
+    "department": "Sales",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1019",
+    "first_name": "Steven",
+    "last_name": "Garcia",
+    "email": "steven.garcia19@company.com",
+    "phone": "+1555010019",
+    "salary": "99448.00",
+    "joining_date": "2025-11-29",
+    "designation": "Department Manager",
+    "department": "Customer Support",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP15000",
+    "first_name": "Sarah",
+    "last_name": "Young",
+    "email": "emp5000@company.com",
+    "phone": "+1555105000",
+    "salary": "62232.00",
+    "joining_date": "2025-04-22",
+    "designation": "Sales Executive",
+    "department": "Sales",
+    "status": "inactive"
+}

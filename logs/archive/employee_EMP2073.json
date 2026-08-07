@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2073",
+    "first_name": "Robert",
+    "last_name": "Thompson",
+    "email": "robert.thompson73@company.com",
+    "phone": "+1555020073",
+    "salary": "57558.00",
+    "joining_date": "2025-02-18",
+    "designation": "Financial Analyst",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1012",
+    "first_name": "Daniel",
+    "last_name": "Miller",
+    "email": "daniel.miller12@company.com",
+    "phone": "+1555010012",
+    "salary": "131007.00",
+    "joining_date": "2024-01-21",
+    "designation": "Department Manager",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

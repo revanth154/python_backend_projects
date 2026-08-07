@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1015",
+    "first_name": "Emily",
+    "last_name": "Lee",
+    "email": "emily.lee15@company.com",
+    "phone": "+1555010015",
+    "salary": "116378.00",
+    "joining_date": "2024-10-25",
+    "designation": "Department Manager",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

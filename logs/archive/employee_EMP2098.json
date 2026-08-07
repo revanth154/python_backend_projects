@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2098",
+    "first_name": "Jessica",
+    "last_name": "Brown",
+    "email": "jessica.brown98@company.com",
+    "phone": "+1555020098",
+    "salary": "69476.00",
+    "joining_date": "2026-03-05",
+    "designation": "UI/UX Designer",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

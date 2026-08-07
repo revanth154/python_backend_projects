@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2044",
+    "first_name": "Robert",
+    "last_name": "Miller",
+    "email": "robert.miller44@company.com",
+    "phone": "+1555020044",
+    "salary": "50138.00",
+    "joining_date": "2025-07-05",
+    "designation": "Legal Counsel",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

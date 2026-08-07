@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2075",
+    "first_name": "Linda",
+    "last_name": "Thomas",
+    "email": "linda.thomas75@company.com",
+    "phone": "+1555020075",
+    "salary": "67053.00",
+    "joining_date": "2025-10-31",
+    "designation": "Legal Counsel",
+    "department": "Human Resources",
+    "status": "active"
+}

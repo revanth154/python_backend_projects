@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2080",
+    "first_name": "John",
+    "last_name": "Allen",
+    "email": "john.allen80@company.com",
+    "phone": "+1555020080",
+    "salary": "79982.00",
+    "joining_date": "2025-03-03",
+    "designation": "UI/UX Designer",
+    "department": "Customer Support",
+    "status": "active"
+}

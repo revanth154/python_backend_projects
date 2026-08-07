@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2022",
+    "first_name": "Patricia",
+    "last_name": "Clark",
+    "email": "patricia.clark22@company.com",
+    "phone": "+1555020022",
+    "salary": "53965.00",
+    "joining_date": "2026-02-11",
+    "designation": "Software Engineer",
+    "department": "Product Management",
+    "status": "active"
+}

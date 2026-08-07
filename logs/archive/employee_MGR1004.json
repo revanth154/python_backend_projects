@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1004",
+    "first_name": "Sarah",
+    "last_name": "Thomas",
+    "email": "sarah.thomas4@company.com",
+    "phone": "+1555010004",
+    "salary": "143005.00",
+    "joining_date": "2024-07-23",
+    "designation": "Department Manager",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

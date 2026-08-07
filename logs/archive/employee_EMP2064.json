@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2064",
+    "first_name": "Lisa",
+    "last_name": "Williams",
+    "email": "lisa.williams64@company.com",
+    "phone": "+1555020064",
+    "salary": "53016.00",
+    "joining_date": "2025-11-17",
+    "designation": "Senior Developer",
+    "department": "Sales",
+    "status": "active"
+}

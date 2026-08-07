@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2069",
+    "first_name": "Joseph",
+    "last_name": "Jackson",
+    "email": "joseph.jackson69@company.com",
+    "phone": "+1555020069",
+    "salary": "47547.00",
+    "joining_date": "2026-05-05",
+    "designation": "Legal Counsel",
+    "department": "Engineering",
+    "status": "active"
+}

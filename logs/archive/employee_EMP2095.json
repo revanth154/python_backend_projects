@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2095",
+    "first_name": "Betty",
+    "last_name": "Robinson",
+    "email": "betty.robinson95@company.com",
+    "phone": "+1555020095",
+    "salary": "54417.00",
+    "joining_date": "2026-02-16",
+    "designation": "Senior Developer",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

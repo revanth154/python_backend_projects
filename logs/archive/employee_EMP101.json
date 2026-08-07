@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP101",
+    "first_name": "Admin",
+    "last_name": "User",
+    "email": "testadmin@acme.com",
+    "phone": "1234567890",
+    "salary": "150000.00",
+    "joining_date": "2025-01-01",
+    "designation": "System Admin",
+    "department": "Engineering",
+    "status": "active"
+}

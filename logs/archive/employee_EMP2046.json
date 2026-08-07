@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2046",
+    "first_name": "Thomas",
+    "last_name": "Brown",
+    "email": "thomas.brown46@company.com",
+    "phone": "+1555020046",
+    "salary": "50683.00",
+    "joining_date": "2025-06-08",
+    "designation": "Product Owner",
+    "department": "Product Management",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1016",
+    "first_name": "Jane",
+    "last_name": "Miller",
+    "email": "jane.miller16@company.com",
+    "phone": "+1555010016",
+    "salary": "132439.00",
+    "joining_date": "2025-10-01",
+    "designation": "Department Manager",
+    "department": "Sales",
+    "status": "active"
+}

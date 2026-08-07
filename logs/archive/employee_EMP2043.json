@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2043",
+    "first_name": "John",
+    "last_name": "Garcia",
+    "email": "john.garcia43@company.com",
+    "phone": "+1555020043",
+    "salary": "74615.00",
+    "joining_date": "2026-02-26",
+    "designation": "Software Engineer",
+    "department": "Sales",
+    "status": "active"
+}

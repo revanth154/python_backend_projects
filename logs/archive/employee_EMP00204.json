@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP00204",
+    "first_name": "Sai Mohan",
+    "last_name": "Reddy",
+    "email": "sarveshwarareddy9@gmail.com",
+    "phone": "9964876654",
+    "salary": "10000.00",
+    "joining_date": "2026-07-09",
+    "designation": "EMPLOYEE",
+    "department": "Engineering",
+    "status": "inactive"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2070",
+    "first_name": "Karen",
+    "last_name": "Martin",
+    "email": "karen.martin70@company.com",
+    "phone": "+1555020070",
+    "salary": "60690.00",
+    "joining_date": "2026-04-12",
+    "designation": "Marketing Associate",
+    "department": "Sales",
+    "status": "active"
+}

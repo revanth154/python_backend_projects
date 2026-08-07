@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2093",
+    "first_name": "Jane",
+    "last_name": "Young",
+    "email": "jane.young93@company.com",
+    "phone": "+1555020093",
+    "salary": "69250.00",
+    "joining_date": "2025-12-30",
+    "designation": "Software Engineer",
+    "department": "Human Resources",
+    "status": "active"
+}

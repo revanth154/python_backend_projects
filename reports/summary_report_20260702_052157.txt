@@ -1,0 +1,32 @@
+ACME CORPORATION HRMS REPORT
+Generated on: July 02, 2026 at 05:21 AM
+==================================================
+
+1. EMPLOYEE SUMMARY
+--------------------------------------------------
+Total Employee Records: 151
+Active Employees:       150
+Inactive Employees:     1
+
+2. DEPARTMENT SUMMARY
+--------------------------------------------------
+- Engineering              : 20 employees
+- Human Resources          : 19 employees
+- Customer Support         : 15 employees
+- Sales                    : 15 employees
+- Legal & Compliance       : 15 employees
+- Operations & Logistics   : 13 employees
+- Marketing                : 12 employees
+- Product Management       : 12 employees
+- Finance & Payroll        : 8 employees
+- Finance                  : 8 employees
+- Support                  : 7 employees
+- Quality Assurance        : 7 employees
+
+3. SALARY SUMMARY
+--------------------------------------------------
+Total Salary Budget:    INR 416,614,080.00
+Average Salary:         INR 2,759,033.60
+Minimum Salary:         INR 400,000.00
+Maximum Salary:         INR 6,000,000.00
+==================================================

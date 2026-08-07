@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2063",
+    "first_name": "Joseph",
+    "last_name": "Robinson",
+    "email": "joseph.robinson63@company.com",
+    "phone": "+1555020063",
+    "salary": "52440.00",
+    "joining_date": "2025-11-25",
+    "designation": "QA Tester",
+    "department": "Engineering",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2014",
+    "first_name": "Sandra",
+    "last_name": "Wilson",
+    "email": "sandra.wilson14@company.com",
+    "phone": "+1555020014",
+    "salary": "75222.00",
+    "joining_date": "2025-08-11",
+    "designation": "Financial Analyst",
+    "department": "Sales",
+    "status": "active"
+}

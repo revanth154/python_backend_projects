@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2019",
+    "first_name": "William",
+    "last_name": "Clark",
+    "email": "william.clark19@company.com",
+    "phone": "+1555020019",
+    "salary": "56594.00",
+    "joining_date": "2025-12-16",
+    "designation": "Software Engineer",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

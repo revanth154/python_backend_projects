@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1013",
+    "first_name": "Emily",
+    "last_name": "Lee",
+    "email": "emily.lee13@company.com",
+    "phone": "+1555010013",
+    "salary": "136725.00",
+    "joining_date": "2024-11-04",
+    "designation": "Department Manager",
+    "department": "Human Resources",
+    "status": "active"
+}

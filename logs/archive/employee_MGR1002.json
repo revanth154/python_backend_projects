@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1002",
+    "first_name": "Thomas",
+    "last_name": "Brown",
+    "email": "thomas.brown2@company.com",
+    "phone": "+1555010002",
+    "salary": "148942.00",
+    "joining_date": "2025-04-15",
+    "designation": "Department Manager",
+    "department": "Marketing",
+    "status": "active"
+}

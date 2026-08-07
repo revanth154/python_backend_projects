@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2028",
+    "first_name": "Sarah",
+    "last_name": "Gonzalez",
+    "email": "sarah.gonzalez28@company.com",
+    "phone": "+1555020028",
+    "salary": "70222.00",
+    "joining_date": "2025-11-24",
+    "designation": "UI/UX Designer",
+    "department": "Human Resources",
+    "status": "active"
+}

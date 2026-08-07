@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2062",
+    "first_name": "Linda",
+    "last_name": "Gonzalez",
+    "email": "linda.gonzalez62@company.com",
+    "phone": "+1555020062",
+    "salary": "79695.00",
+    "joining_date": "2026-02-08",
+    "designation": "Sales Executive",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

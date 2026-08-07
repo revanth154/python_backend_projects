@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP00209",
+    "first_name": "vamshi",
+    "last_name": "k",
+    "email": "vamshik080@gmail.com",
+    "phone": "8864456653",
+    "salary": "10000.00",
+    "joining_date": "2026-07-09",
+    "designation": "ADMIN",
+    "department": "Engineering",
+    "status": "inactive"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2017",
+    "first_name": "James",
+    "last_name": "Moore",
+    "email": "james.moore17@company.com",
+    "phone": "+1555020017",
+    "salary": "76504.00",
+    "joining_date": "2025-05-10",
+    "designation": "Financial Analyst",
+    "department": "Customer Support",
+    "status": "active"
+}

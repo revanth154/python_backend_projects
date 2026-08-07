@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2009",
+    "first_name": "Ruth",
+    "last_name": "Moore",
+    "email": "ruth.moore9@company.com",
+    "phone": "+1555020009",
+    "salary": "46787.00",
+    "joining_date": "2025-10-10",
+    "designation": "Sales Executive",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

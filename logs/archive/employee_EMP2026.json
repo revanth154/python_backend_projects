@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2026",
+    "first_name": "Joseph",
+    "last_name": "Martinez",
+    "email": "joseph.martinez26@company.com",
+    "phone": "+1555020026",
+    "salary": "76544.00",
+    "joining_date": "2025-05-30",
+    "designation": "Sales Executive",
+    "department": "Human Resources",
+    "status": "active"
+}

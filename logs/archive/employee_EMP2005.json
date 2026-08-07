@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2005",
+    "first_name": "Daniel",
+    "last_name": "Jackson",
+    "email": "daniel.jackson5@company.com",
+    "phone": "+1555020005",
+    "salary": "74877.00",
+    "joining_date": "2026-03-28",
+    "designation": "UI/UX Designer",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2086",
+    "first_name": "Donna",
+    "last_name": "Allen",
+    "email": "donna.allen86@company.com",
+    "phone": "+1555020086",
+    "salary": "56896.00",
+    "joining_date": "2026-02-23",
+    "designation": "Senior Developer",
+    "department": "Product Management",
+    "status": "active"
+}

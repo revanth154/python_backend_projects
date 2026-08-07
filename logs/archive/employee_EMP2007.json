@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2007",
+    "first_name": "Elizabeth",
+    "last_name": "Harris",
+    "email": "elizabeth.harris7@company.com",
+    "phone": "+1555020007",
+    "salary": "50599.00",
+    "joining_date": "2025-11-09",
+    "designation": "Senior Developer",
+    "department": "Sales",
+    "status": "active"
+}

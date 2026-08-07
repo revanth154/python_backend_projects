@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2085",
+    "first_name": "Nancy",
+    "last_name": "Harris",
+    "email": "nancy.harris85@company.com",
+    "phone": "+1555020085",
+    "salary": "50601.00",
+    "joining_date": "2025-09-09",
+    "designation": "Marketing Associate",
+    "department": "Marketing",
+    "status": "active"
+}

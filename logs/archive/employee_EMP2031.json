@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2031",
+    "first_name": "Joseph",
+    "last_name": "Thompson",
+    "email": "joseph.thompson31@company.com",
+    "phone": "+1555020031",
+    "salary": "59450.00",
+    "joining_date": "2025-11-15",
+    "designation": "Marketing Associate",
+    "department": "Customer Support",
+    "status": "active"
+}

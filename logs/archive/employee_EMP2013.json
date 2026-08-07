@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2013",
+    "first_name": "Jane",
+    "last_name": "Miller",
+    "email": "jane.miller13@company.com",
+    "phone": "+1555020013",
+    "salary": "75308.00",
+    "joining_date": "2025-10-10",
+    "designation": "Sales Executive",
+    "department": "Marketing",
+    "status": "active"
+}

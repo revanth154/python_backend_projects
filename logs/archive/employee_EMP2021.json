@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2021",
+    "first_name": "Steven",
+    "last_name": "Lee",
+    "email": "steven.lee21@company.com",
+    "phone": "+1555020021",
+    "salary": "61765.00",
+    "joining_date": "2025-02-17",
+    "designation": "Financial Analyst",
+    "department": "Customer Support",
+    "status": "active"
+}

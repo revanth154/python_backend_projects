@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2079",
+    "first_name": "Karen",
+    "last_name": "Lee",
+    "email": "karen.lee79@company.com",
+    "phone": "+1555020079",
+    "salary": "45433.00",
+    "joining_date": "2025-11-07",
+    "designation": "Product Owner",
+    "department": "Product Management",
+    "status": "active"
+}

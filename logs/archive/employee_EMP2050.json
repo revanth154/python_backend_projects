@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2050",
+    "first_name": "Daniel",
+    "last_name": "Allen",
+    "email": "daniel.allen50@company.com",
+    "phone": "+1555020050",
+    "salary": "78798.00",
+    "joining_date": "2025-03-16",
+    "designation": "QA Tester",
+    "department": "Human Resources",
+    "status": "active"
+}

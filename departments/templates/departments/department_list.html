@@ -1,0 +1,71 @@
+{% extends 'employees/base.html' %}
+
+{% block title %}Departments{% endblock %}
+{% block header %}Departments{% endblock %}
+
+{% block subheader %}
+<a href="{% url 'departments:department_add' %}" class="btn btn-primary">+ Add Department</a>
+{% endblock %}
+
+{% block content %}
+<!-- Search and Filter Bar -->
+<form method="GET" class="filter-bar">
+    <div class="form-group" style="margin-bottom: 0; flex: 1;">
+        <label for="search">Search</label>
+        <input type="text" name="search" id="search" class="form-control" placeholder="Search departments by name..." value="{{ search }}">
+    </div>
+    <button type="submit" class="btn btn-secondary" style="margin-bottom: 4px;">Search</button>
+    <a href="{% url 'departments:department_list' %}" class="btn btn-secondary" style="margin-bottom: 4px;">Clear</a>
+</form>
+
+<div class="card">
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>Created At</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for department in departments %}
+                <tr>
+                    <td style="font-weight: 600; color: var(--primary-color);">{{ department.name }}</td>
+                    <td>{{ department.description|truncatewords:15 }}</td>
+                    <td>{{ department.created_at|date:"d M Y" }}</td>
+                    <td>
+                        <a href="{% url 'departments:department_edit' department.pk %}" class="btn btn-secondary btn-sm">Edit</a>
+                        <a href="{% url 'departments:department_delete' department.pk %}" class="btn btn-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                        No departments found.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+    {% if departments.has_other_pages %}
+    <div class="pagination" style="display: flex; gap: 0.5rem; justify-content: center; align-items: center; margin-top: 1.5rem;">
+        {% if departments.has_previous %}
+        <a href="?page=1{% if search %}&search={{ search }}{% endif %}" class="page-link">First</a>
+        <a href="?page={{ departments.previous_page_number }}{% if search %}&search={{ search }}{% endif %}" class="page-link">Previous</a>
+        {% endif %}
+        
+        <span class="page-link active">Page {{ departments.number }} of {{ departments.paginator.num_pages }}</span>
+
+        {% if departments.has_next %}
+        <a href="?page={{ departments.next_page_number }}{% if search %}&search={{ search }}{% endif %}" class="page-link">Next</a>
+        <a href="?page={{ departments.paginator.num_pages }}{% if search %}&search={{ search }}{% endif %}" class="page-link">Last</a>
+        {% endif %}
+    </div>
+    {% endif %}
+{% endblock %}
+

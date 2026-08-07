@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2067",
+    "first_name": "Jessica",
+    "last_name": "Rodriguez",
+    "email": "jessica.rodriguez67@company.com",
+    "phone": "+1555020067",
+    "salary": "73010.00",
+    "joining_date": "2026-06-06",
+    "designation": "Marketing Associate",
+    "department": "Human Resources",
+    "status": "active"
+}

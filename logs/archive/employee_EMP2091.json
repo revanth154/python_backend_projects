@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2091",
+    "first_name": "Matthew",
+    "last_name": "Robinson",
+    "email": "matthew.robinson91@company.com",
+    "phone": "+1555020091",
+    "salary": "51390.00",
+    "joining_date": "2025-06-21",
+    "designation": "UI/UX Designer",
+    "department": "Sales",
+    "status": "active"
+}

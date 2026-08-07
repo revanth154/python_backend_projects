@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1003",
+    "first_name": "Charles",
+    "last_name": "Rodriguez",
+    "email": "charles.rodriguez3@company.com",
+    "phone": "+1555010003",
+    "salary": "103524.00",
+    "joining_date": "2025-03-21",
+    "designation": "Department Manager",
+    "department": "Engineering",
+    "status": "active"
+}

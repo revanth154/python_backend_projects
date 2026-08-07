@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2025",
+    "first_name": "William",
+    "last_name": "Moore",
+    "email": "william.moore25@company.com",
+    "phone": "+1555020025",
+    "salary": "46839.00",
+    "joining_date": "2025-12-01",
+    "designation": "QA Tester",
+    "department": "Product Management",
+    "status": "active"
+}

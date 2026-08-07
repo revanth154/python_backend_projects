@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2089",
+    "first_name": "Michael",
+    "last_name": "Taylor",
+    "email": "michael.taylor89@company.com",
+    "phone": "+1555020089",
+    "salary": "48532.00",
+    "joining_date": "2025-04-04",
+    "designation": "Support Specialist",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

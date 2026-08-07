@@ -1,0 +1,20 @@
+[run]
+source = .
+omit =
+    .venv*/*
+    manage.py
+    company_portal/wsgi.py
+    company_portal/asgi.py
+    company_portal/celery.py
+    employee_management_system/*
+    employee_api/*
+    Python-Practice/*
+    */tests/*
+    */tests.py
+    */migrations/*
+    employees/management/commands/*
+    measure_performance.py
+    run_tests_and_report.py
+    setup_beat.py
+    services/report_service.py
+    api/v2/*

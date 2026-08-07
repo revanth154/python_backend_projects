@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2024",
+    "first_name": "Sarah",
+    "last_name": "Miller",
+    "email": "sarah.miller24@company.com",
+    "phone": "+1555020024",
+    "salary": "66218.00",
+    "joining_date": "2026-02-18",
+    "designation": "Software Engineer",
+    "department": "Human Resources",
+    "status": "active"
+}

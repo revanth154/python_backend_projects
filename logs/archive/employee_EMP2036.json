@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2036",
+    "first_name": "James",
+    "last_name": "Allen",
+    "email": "james.allen36@company.com",
+    "phone": "+1555020036",
+    "salary": "74280.00",
+    "joining_date": "2026-05-23",
+    "designation": "Marketing Associate",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2004",
+    "first_name": "Karen",
+    "last_name": "Young",
+    "email": "karen.young4@company.com",
+    "phone": "+1555020004",
+    "salary": "76908.00",
+    "joining_date": "2025-12-06",
+    "designation": "Senior Developer",
+    "department": "Sales",
+    "status": "active"
+}

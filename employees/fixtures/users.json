@@ -1,0 +1,1892 @@
+[
+  {
+    "model": "accounts.user",
+    "pk": 1,
+    "fields": {
+      "email": "manager1@company.local",
+      "employee_id": "EMP001",
+      "username": "manager1",
+      "phone": "9000000001",
+      "role": "MANAGER",
+      "first_name": "Manager1",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": true,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 2,
+    "fields": {
+      "email": "manager2@company.local",
+      "employee_id": "EMP002",
+      "username": "manager2",
+      "phone": "9000000002",
+      "role": "MANAGER",
+      "first_name": "Manager2",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": true,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 3,
+    "fields": {
+      "email": "manager3@company.local",
+      "employee_id": "EMP003",
+      "username": "manager3",
+      "phone": "9000000003",
+      "role": "MANAGER",
+      "first_name": "Manager3",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": true,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 4,
+    "fields": {
+      "email": "manager4@company.local",
+      "employee_id": "EMP004",
+      "username": "manager4",
+      "phone": "9000000004",
+      "role": "MANAGER",
+      "first_name": "Manager4",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": true,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 5,
+    "fields": {
+      "email": "manager5@company.local",
+      "employee_id": "EMP005",
+      "username": "manager5",
+      "phone": "9000000005",
+      "role": "MANAGER",
+      "first_name": "Manager5",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": true,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 6,
+    "fields": {
+      "email": "employee1@company.local",
+      "employee_id": "EMP101",
+      "username": "employee1",
+      "phone": "9100000001",
+      "role": "EMPLOYEE",
+      "first_name": "Employee1",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 7,
+    "fields": {
+      "email": "employee2@company.local",
+      "employee_id": "EMP102",
+      "username": "employee2",
+      "phone": "9100000002",
+      "role": "EMPLOYEE",
+      "first_name": "Employee2",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 8,
+    "fields": {
+      "email": "employee3@company.local",
+      "employee_id": "EMP103",
+      "username": "employee3",
+      "phone": "9100000003",
+      "role": "EMPLOYEE",
+      "first_name": "Employee3",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 9,
+    "fields": {
+      "email": "employee4@company.local",
+      "employee_id": "EMP104",
+      "username": "employee4",
+      "phone": "9100000004",
+      "role": "EMPLOYEE",
+      "first_name": "Employee4",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 10,
+    "fields": {
+      "email": "employee5@company.local",
+      "employee_id": "EMP105",
+      "username": "employee5",
+      "phone": "9100000005",
+      "role": "EMPLOYEE",
+      "first_name": "Employee5",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 11,
+    "fields": {
+      "email": "employee6@company.local",
+      "employee_id": "EMP106",
+      "username": "employee6",
+      "phone": "9100000006",
+      "role": "EMPLOYEE",
+      "first_name": "Employee6",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 12,
+    "fields": {
+      "email": "employee7@company.local",
+      "employee_id": "EMP107",
+      "username": "employee7",
+      "phone": "9100000007",
+      "role": "EMPLOYEE",
+      "first_name": "Employee7",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 13,
+    "fields": {
+      "email": "employee8@company.local",
+      "employee_id": "EMP108",
+      "username": "employee8",
+      "phone": "9100000008",
+      "role": "EMPLOYEE",
+      "first_name": "Employee8",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 14,
+    "fields": {
+      "email": "employee9@company.local",
+      "employee_id": "EMP109",
+      "username": "employee9",
+      "phone": "9100000009",
+      "role": "EMPLOYEE",
+      "first_name": "Employee9",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 15,
+    "fields": {
+      "email": "employee10@company.local",
+      "employee_id": "EMP110",
+      "username": "employee10",
+      "phone": "9100000010",
+      "role": "EMPLOYEE",
+      "first_name": "Employee10",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 16,
+    "fields": {
+      "email": "employee11@company.local",
+      "employee_id": "EMP111",
+      "username": "employee11",
+      "phone": "9100000011",
+      "role": "EMPLOYEE",
+      "first_name": "Employee11",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 17,
+    "fields": {
+      "email": "employee12@company.local",
+      "employee_id": "EMP112",
+      "username": "employee12",
+      "phone": "9100000012",
+      "role": "EMPLOYEE",
+      "first_name": "Employee12",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 18,
+    "fields": {
+      "email": "employee13@company.local",
+      "employee_id": "EMP113",
+      "username": "employee13",
+      "phone": "9100000013",
+      "role": "EMPLOYEE",
+      "first_name": "Employee13",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 19,
+    "fields": {
+      "email": "employee14@company.local",
+      "employee_id": "EMP114",
+      "username": "employee14",
+      "phone": "9100000014",
+      "role": "EMPLOYEE",
+      "first_name": "Employee14",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 20,
+    "fields": {
+      "email": "employee15@company.local",
+      "employee_id": "EMP115",
+      "username": "employee15",
+      "phone": "9100000015",
+      "role": "EMPLOYEE",
+      "first_name": "Employee15",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 21,
+    "fields": {
+      "email": "employee16@company.local",
+      "employee_id": "EMP116",
+      "username": "employee16",
+      "phone": "9100000016",
+      "role": "EMPLOYEE",
+      "first_name": "Employee16",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 22,
+    "fields": {
+      "email": "employee17@company.local",
+      "employee_id": "EMP117",
+      "username": "employee17",
+      "phone": "9100000017",
+      "role": "EMPLOYEE",
+      "first_name": "Employee17",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 23,
+    "fields": {
+      "email": "employee18@company.local",
+      "employee_id": "EMP118",
+      "username": "employee18",
+      "phone": "9100000018",
+      "role": "EMPLOYEE",
+      "first_name": "Employee18",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 24,
+    "fields": {
+      "email": "employee19@company.local",
+      "employee_id": "EMP119",
+      "username": "employee19",
+      "phone": "9100000019",
+      "role": "EMPLOYEE",
+      "first_name": "Employee19",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 25,
+    "fields": {
+      "email": "employee20@company.local",
+      "employee_id": "EMP120",
+      "username": "employee20",
+      "phone": "9100000020",
+      "role": "EMPLOYEE",
+      "first_name": "Employee20",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 26,
+    "fields": {
+      "email": "employee21@company.local",
+      "employee_id": "EMP121",
+      "username": "employee21",
+      "phone": "9100000021",
+      "role": "EMPLOYEE",
+      "first_name": "Employee21",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 27,
+    "fields": {
+      "email": "employee22@company.local",
+      "employee_id": "EMP122",
+      "username": "employee22",
+      "phone": "9100000022",
+      "role": "EMPLOYEE",
+      "first_name": "Employee22",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 28,
+    "fields": {
+      "email": "employee23@company.local",
+      "employee_id": "EMP123",
+      "username": "employee23",
+      "phone": "9100000023",
+      "role": "EMPLOYEE",
+      "first_name": "Employee23",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 29,
+    "fields": {
+      "email": "employee24@company.local",
+      "employee_id": "EMP124",
+      "username": "employee24",
+      "phone": "9100000024",
+      "role": "EMPLOYEE",
+      "first_name": "Employee24",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 30,
+    "fields": {
+      "email": "employee25@company.local",
+      "employee_id": "EMP125",
+      "username": "employee25",
+      "phone": "9100000025",
+      "role": "EMPLOYEE",
+      "first_name": "Employee25",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 31,
+    "fields": {
+      "email": "employee26@company.local",
+      "employee_id": "EMP126",
+      "username": "employee26",
+      "phone": "9100000026",
+      "role": "EMPLOYEE",
+      "first_name": "Employee26",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 32,
+    "fields": {
+      "email": "employee27@company.local",
+      "employee_id": "EMP127",
+      "username": "employee27",
+      "phone": "9100000027",
+      "role": "EMPLOYEE",
+      "first_name": "Employee27",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 33,
+    "fields": {
+      "email": "employee28@company.local",
+      "employee_id": "EMP128",
+      "username": "employee28",
+      "phone": "9100000028",
+      "role": "EMPLOYEE",
+      "first_name": "Employee28",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 34,
+    "fields": {
+      "email": "employee29@company.local",
+      "employee_id": "EMP129",
+      "username": "employee29",
+      "phone": "9100000029",
+      "role": "EMPLOYEE",
+      "first_name": "Employee29",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 35,
+    "fields": {
+      "email": "employee30@company.local",
+      "employee_id": "EMP130",
+      "username": "employee30",
+      "phone": "9100000030",
+      "role": "EMPLOYEE",
+      "first_name": "Employee30",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 36,
+    "fields": {
+      "email": "employee31@company.local",
+      "employee_id": "EMP131",
+      "username": "employee31",
+      "phone": "9100000031",
+      "role": "EMPLOYEE",
+      "first_name": "Employee31",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 37,
+    "fields": {
+      "email": "employee32@company.local",
+      "employee_id": "EMP132",
+      "username": "employee32",
+      "phone": "9100000032",
+      "role": "EMPLOYEE",
+      "first_name": "Employee32",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 38,
+    "fields": {
+      "email": "employee33@company.local",
+      "employee_id": "EMP133",
+      "username": "employee33",
+      "phone": "9100000033",
+      "role": "EMPLOYEE",
+      "first_name": "Employee33",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 39,
+    "fields": {
+      "email": "employee34@company.local",
+      "employee_id": "EMP134",
+      "username": "employee34",
+      "phone": "9100000034",
+      "role": "EMPLOYEE",
+      "first_name": "Employee34",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 40,
+    "fields": {
+      "email": "employee35@company.local",
+      "employee_id": "EMP135",
+      "username": "employee35",
+      "phone": "9100000035",
+      "role": "EMPLOYEE",
+      "first_name": "Employee35",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 41,
+    "fields": {
+      "email": "employee36@company.local",
+      "employee_id": "EMP136",
+      "username": "employee36",
+      "phone": "9100000036",
+      "role": "EMPLOYEE",
+      "first_name": "Employee36",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 42,
+    "fields": {
+      "email": "employee37@company.local",
+      "employee_id": "EMP137",
+      "username": "employee37",
+      "phone": "9100000037",
+      "role": "EMPLOYEE",
+      "first_name": "Employee37",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 43,
+    "fields": {
+      "email": "employee38@company.local",
+      "employee_id": "EMP138",
+      "username": "employee38",
+      "phone": "9100000038",
+      "role": "EMPLOYEE",
+      "first_name": "Employee38",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 44,
+    "fields": {
+      "email": "employee39@company.local",
+      "employee_id": "EMP139",
+      "username": "employee39",
+      "phone": "9100000039",
+      "role": "EMPLOYEE",
+      "first_name": "Employee39",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 45,
+    "fields": {
+      "email": "employee40@company.local",
+      "employee_id": "EMP140",
+      "username": "employee40",
+      "phone": "9100000040",
+      "role": "EMPLOYEE",
+      "first_name": "Employee40",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 46,
+    "fields": {
+      "email": "employee41@company.local",
+      "employee_id": "EMP141",
+      "username": "employee41",
+      "phone": "9100000041",
+      "role": "EMPLOYEE",
+      "first_name": "Employee41",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 47,
+    "fields": {
+      "email": "employee42@company.local",
+      "employee_id": "EMP142",
+      "username": "employee42",
+      "phone": "9100000042",
+      "role": "EMPLOYEE",
+      "first_name": "Employee42",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 48,
+    "fields": {
+      "email": "employee43@company.local",
+      "employee_id": "EMP143",
+      "username": "employee43",
+      "phone": "9100000043",
+      "role": "EMPLOYEE",
+      "first_name": "Employee43",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 49,
+    "fields": {
+      "email": "employee44@company.local",
+      "employee_id": "EMP144",
+      "username": "employee44",
+      "phone": "9100000044",
+      "role": "EMPLOYEE",
+      "first_name": "Employee44",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 50,
+    "fields": {
+      "email": "employee45@company.local",
+      "employee_id": "EMP145",
+      "username": "employee45",
+      "phone": "9100000045",
+      "role": "EMPLOYEE",
+      "first_name": "Employee45",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 51,
+    "fields": {
+      "email": "employee46@company.local",
+      "employee_id": "EMP146",
+      "username": "employee46",
+      "phone": "9100000046",
+      "role": "EMPLOYEE",
+      "first_name": "Employee46",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 52,
+    "fields": {
+      "email": "employee47@company.local",
+      "employee_id": "EMP147",
+      "username": "employee47",
+      "phone": "9100000047",
+      "role": "EMPLOYEE",
+      "first_name": "Employee47",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 53,
+    "fields": {
+      "email": "employee48@company.local",
+      "employee_id": "EMP148",
+      "username": "employee48",
+      "phone": "9100000048",
+      "role": "EMPLOYEE",
+      "first_name": "Employee48",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 54,
+    "fields": {
+      "email": "employee49@company.local",
+      "employee_id": "EMP149",
+      "username": "employee49",
+      "phone": "9100000049",
+      "role": "EMPLOYEE",
+      "first_name": "Employee49",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 55,
+    "fields": {
+      "email": "employee50@company.local",
+      "employee_id": "EMP150",
+      "username": "employee50",
+      "phone": "9100000050",
+      "role": "EMPLOYEE",
+      "first_name": "Employee50",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 56,
+    "fields": {
+      "email": "employee51@company.local",
+      "employee_id": "EMP151",
+      "username": "employee51",
+      "phone": "9100000051",
+      "role": "EMPLOYEE",
+      "first_name": "Employee51",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 57,
+    "fields": {
+      "email": "employee52@company.local",
+      "employee_id": "EMP152",
+      "username": "employee52",
+      "phone": "9100000052",
+      "role": "EMPLOYEE",
+      "first_name": "Employee52",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 58,
+    "fields": {
+      "email": "employee53@company.local",
+      "employee_id": "EMP153",
+      "username": "employee53",
+      "phone": "9100000053",
+      "role": "EMPLOYEE",
+      "first_name": "Employee53",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 59,
+    "fields": {
+      "email": "employee54@company.local",
+      "employee_id": "EMP154",
+      "username": "employee54",
+      "phone": "9100000054",
+      "role": "EMPLOYEE",
+      "first_name": "Employee54",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 60,
+    "fields": {
+      "email": "employee55@company.local",
+      "employee_id": "EMP155",
+      "username": "employee55",
+      "phone": "9100000055",
+      "role": "EMPLOYEE",
+      "first_name": "Employee55",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 61,
+    "fields": {
+      "email": "employee56@company.local",
+      "employee_id": "EMP156",
+      "username": "employee56",
+      "phone": "9100000056",
+      "role": "EMPLOYEE",
+      "first_name": "Employee56",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 62,
+    "fields": {
+      "email": "employee57@company.local",
+      "employee_id": "EMP157",
+      "username": "employee57",
+      "phone": "9100000057",
+      "role": "EMPLOYEE",
+      "first_name": "Employee57",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 63,
+    "fields": {
+      "email": "employee58@company.local",
+      "employee_id": "EMP158",
+      "username": "employee58",
+      "phone": "9100000058",
+      "role": "EMPLOYEE",
+      "first_name": "Employee58",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 64,
+    "fields": {
+      "email": "employee59@company.local",
+      "employee_id": "EMP159",
+      "username": "employee59",
+      "phone": "9100000059",
+      "role": "EMPLOYEE",
+      "first_name": "Employee59",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 65,
+    "fields": {
+      "email": "employee60@company.local",
+      "employee_id": "EMP160",
+      "username": "employee60",
+      "phone": "9100000060",
+      "role": "EMPLOYEE",
+      "first_name": "Employee60",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 66,
+    "fields": {
+      "email": "employee61@company.local",
+      "employee_id": "EMP161",
+      "username": "employee61",
+      "phone": "9100000061",
+      "role": "EMPLOYEE",
+      "first_name": "Employee61",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 67,
+    "fields": {
+      "email": "employee62@company.local",
+      "employee_id": "EMP162",
+      "username": "employee62",
+      "phone": "9100000062",
+      "role": "EMPLOYEE",
+      "first_name": "Employee62",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 68,
+    "fields": {
+      "email": "employee63@company.local",
+      "employee_id": "EMP163",
+      "username": "employee63",
+      "phone": "9100000063",
+      "role": "EMPLOYEE",
+      "first_name": "Employee63",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 69,
+    "fields": {
+      "email": "employee64@company.local",
+      "employee_id": "EMP164",
+      "username": "employee64",
+      "phone": "9100000064",
+      "role": "EMPLOYEE",
+      "first_name": "Employee64",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 70,
+    "fields": {
+      "email": "employee65@company.local",
+      "employee_id": "EMP165",
+      "username": "employee65",
+      "phone": "9100000065",
+      "role": "EMPLOYEE",
+      "first_name": "Employee65",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 71,
+    "fields": {
+      "email": "employee66@company.local",
+      "employee_id": "EMP166",
+      "username": "employee66",
+      "phone": "9100000066",
+      "role": "EMPLOYEE",
+      "first_name": "Employee66",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 72,
+    "fields": {
+      "email": "employee67@company.local",
+      "employee_id": "EMP167",
+      "username": "employee67",
+      "phone": "9100000067",
+      "role": "EMPLOYEE",
+      "first_name": "Employee67",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 73,
+    "fields": {
+      "email": "employee68@company.local",
+      "employee_id": "EMP168",
+      "username": "employee68",
+      "phone": "9100000068",
+      "role": "EMPLOYEE",
+      "first_name": "Employee68",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 74,
+    "fields": {
+      "email": "employee69@company.local",
+      "employee_id": "EMP169",
+      "username": "employee69",
+      "phone": "9100000069",
+      "role": "EMPLOYEE",
+      "first_name": "Employee69",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 75,
+    "fields": {
+      "email": "employee70@company.local",
+      "employee_id": "EMP170",
+      "username": "employee70",
+      "phone": "9100000070",
+      "role": "EMPLOYEE",
+      "first_name": "Employee70",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 76,
+    "fields": {
+      "email": "employee71@company.local",
+      "employee_id": "EMP171",
+      "username": "employee71",
+      "phone": "9100000071",
+      "role": "EMPLOYEE",
+      "first_name": "Employee71",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 77,
+    "fields": {
+      "email": "employee72@company.local",
+      "employee_id": "EMP172",
+      "username": "employee72",
+      "phone": "9100000072",
+      "role": "EMPLOYEE",
+      "first_name": "Employee72",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 78,
+    "fields": {
+      "email": "employee73@company.local",
+      "employee_id": "EMP173",
+      "username": "employee73",
+      "phone": "9100000073",
+      "role": "EMPLOYEE",
+      "first_name": "Employee73",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 79,
+    "fields": {
+      "email": "employee74@company.local",
+      "employee_id": "EMP174",
+      "username": "employee74",
+      "phone": "9100000074",
+      "role": "EMPLOYEE",
+      "first_name": "Employee74",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 80,
+    "fields": {
+      "email": "employee75@company.local",
+      "employee_id": "EMP175",
+      "username": "employee75",
+      "phone": "9100000075",
+      "role": "EMPLOYEE",
+      "first_name": "Employee75",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 81,
+    "fields": {
+      "email": "employee76@company.local",
+      "employee_id": "EMP176",
+      "username": "employee76",
+      "phone": "9100000076",
+      "role": "EMPLOYEE",
+      "first_name": "Employee76",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 82,
+    "fields": {
+      "email": "employee77@company.local",
+      "employee_id": "EMP177",
+      "username": "employee77",
+      "phone": "9100000077",
+      "role": "EMPLOYEE",
+      "first_name": "Employee77",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 83,
+    "fields": {
+      "email": "employee78@company.local",
+      "employee_id": "EMP178",
+      "username": "employee78",
+      "phone": "9100000078",
+      "role": "EMPLOYEE",
+      "first_name": "Employee78",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 84,
+    "fields": {
+      "email": "employee79@company.local",
+      "employee_id": "EMP179",
+      "username": "employee79",
+      "phone": "9100000079",
+      "role": "EMPLOYEE",
+      "first_name": "Employee79",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 85,
+    "fields": {
+      "email": "employee80@company.local",
+      "employee_id": "EMP180",
+      "username": "employee80",
+      "phone": "9100000080",
+      "role": "EMPLOYEE",
+      "first_name": "Employee80",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 86,
+    "fields": {
+      "email": "employee81@company.local",
+      "employee_id": "EMP181",
+      "username": "employee81",
+      "phone": "9100000081",
+      "role": "EMPLOYEE",
+      "first_name": "Employee81",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 87,
+    "fields": {
+      "email": "employee82@company.local",
+      "employee_id": "EMP182",
+      "username": "employee82",
+      "phone": "9100000082",
+      "role": "EMPLOYEE",
+      "first_name": "Employee82",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 88,
+    "fields": {
+      "email": "employee83@company.local",
+      "employee_id": "EMP183",
+      "username": "employee83",
+      "phone": "9100000083",
+      "role": "EMPLOYEE",
+      "first_name": "Employee83",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 89,
+    "fields": {
+      "email": "employee84@company.local",
+      "employee_id": "EMP184",
+      "username": "employee84",
+      "phone": "9100000084",
+      "role": "EMPLOYEE",
+      "first_name": "Employee84",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 90,
+    "fields": {
+      "email": "employee85@company.local",
+      "employee_id": "EMP185",
+      "username": "employee85",
+      "phone": "9100000085",
+      "role": "EMPLOYEE",
+      "first_name": "Employee85",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 91,
+    "fields": {
+      "email": "employee86@company.local",
+      "employee_id": "EMP186",
+      "username": "employee86",
+      "phone": "9100000086",
+      "role": "EMPLOYEE",
+      "first_name": "Employee86",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 92,
+    "fields": {
+      "email": "employee87@company.local",
+      "employee_id": "EMP187",
+      "username": "employee87",
+      "phone": "9100000087",
+      "role": "EMPLOYEE",
+      "first_name": "Employee87",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 93,
+    "fields": {
+      "email": "employee88@company.local",
+      "employee_id": "EMP188",
+      "username": "employee88",
+      "phone": "9100000088",
+      "role": "EMPLOYEE",
+      "first_name": "Employee88",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 94,
+    "fields": {
+      "email": "employee89@company.local",
+      "employee_id": "EMP189",
+      "username": "employee89",
+      "phone": "9100000089",
+      "role": "EMPLOYEE",
+      "first_name": "Employee89",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 95,
+    "fields": {
+      "email": "employee90@company.local",
+      "employee_id": "EMP190",
+      "username": "employee90",
+      "phone": "9100000090",
+      "role": "EMPLOYEE",
+      "first_name": "Employee90",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 96,
+    "fields": {
+      "email": "employee91@company.local",
+      "employee_id": "EMP191",
+      "username": "employee91",
+      "phone": "9100000091",
+      "role": "EMPLOYEE",
+      "first_name": "Employee91",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 97,
+    "fields": {
+      "email": "employee92@company.local",
+      "employee_id": "EMP192",
+      "username": "employee92",
+      "phone": "9100000092",
+      "role": "EMPLOYEE",
+      "first_name": "Employee92",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 98,
+    "fields": {
+      "email": "employee93@company.local",
+      "employee_id": "EMP193",
+      "username": "employee93",
+      "phone": "9100000093",
+      "role": "EMPLOYEE",
+      "first_name": "Employee93",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 99,
+    "fields": {
+      "email": "employee94@company.local",
+      "employee_id": "EMP194",
+      "username": "employee94",
+      "phone": "9100000094",
+      "role": "EMPLOYEE",
+      "first_name": "Employee94",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 100,
+    "fields": {
+      "email": "employee95@company.local",
+      "employee_id": "EMP195",
+      "username": "employee95",
+      "phone": "9100000095",
+      "role": "EMPLOYEE",
+      "first_name": "Employee95",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 101,
+    "fields": {
+      "email": "employee96@company.local",
+      "employee_id": "EMP196",
+      "username": "employee96",
+      "phone": "9100000096",
+      "role": "EMPLOYEE",
+      "first_name": "Employee96",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 102,
+    "fields": {
+      "email": "employee97@company.local",
+      "employee_id": "EMP197",
+      "username": "employee97",
+      "phone": "9100000097",
+      "role": "EMPLOYEE",
+      "first_name": "Employee97",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 103,
+    "fields": {
+      "email": "employee98@company.local",
+      "employee_id": "EMP198",
+      "username": "employee98",
+      "phone": "9100000098",
+      "role": "EMPLOYEE",
+      "first_name": "Employee98",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 104,
+    "fields": {
+      "email": "employee99@company.local",
+      "employee_id": "EMP199",
+      "username": "employee99",
+      "phone": "9100000099",
+      "role": "EMPLOYEE",
+      "first_name": "Employee99",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 105,
+    "fields": {
+      "email": "employee100@company.local",
+      "employee_id": "EMP200",
+      "username": "employee100",
+      "phone": "9100000100",
+      "role": "EMPLOYEE",
+      "first_name": "Employee100",
+      "last_name": "User",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-07-15T11:47:54Z",
+      "password": "pbkdf2_sha256$1200000$AtB6J7JyhmHKrBf1cKt2sm$gVbkYokC3KrE4c3wtDcreB9nuOm3d7wzX30UlT9atTU="
+    }
+  }
+]

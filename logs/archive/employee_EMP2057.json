@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2057",
+    "first_name": "Nancy",
+    "last_name": "Wilson",
+    "email": "nancy.wilson57@company.com",
+    "phone": "+1555020057",
+    "salary": "53012.00",
+    "joining_date": "2026-06-21",
+    "designation": "QA Tester",
+    "department": "Engineering",
+    "status": "active"
+}

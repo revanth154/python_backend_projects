@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2077",
+    "first_name": "Sarah",
+    "last_name": "Thomas",
+    "email": "sarah.thomas77@company.com",
+    "phone": "+1555020077",
+    "salary": "63704.00",
+    "joining_date": "2025-09-23",
+    "designation": "Support Specialist",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

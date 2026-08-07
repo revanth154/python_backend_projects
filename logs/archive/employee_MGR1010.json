@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1010",
+    "first_name": "Emily",
+    "last_name": "Clark",
+    "email": "emily.clark10@company.com",
+    "phone": "+1555010010",
+    "salary": "99424.00",
+    "joining_date": "2024-01-01",
+    "designation": "Department Manager",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1005",
+    "first_name": "Charles",
+    "last_name": "Brown",
+    "email": "charles.brown5@company.com",
+    "phone": "+1555010005",
+    "salary": "125593.00",
+    "joining_date": "2024-08-24",
+    "designation": "Department Manager",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

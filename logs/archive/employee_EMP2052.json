@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2052",
+    "first_name": "Jessica",
+    "last_name": "Jones",
+    "email": "jessica.jones52@company.com",
+    "phone": "+1555020052",
+    "salary": "51368.00",
+    "joining_date": "2025-11-24",
+    "designation": "HR Coordinator",
+    "department": "Customer Support",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2076",
+    "first_name": "John",
+    "last_name": "Rodriguez",
+    "email": "john.rodriguez76@company.com",
+    "phone": "+1555020076",
+    "salary": "72863.00",
+    "joining_date": "2025-11-01",
+    "designation": "Sales Executive",
+    "department": "Marketing",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1014",
+    "first_name": "David",
+    "last_name": "Williams",
+    "email": "david.williams14@company.com",
+    "phone": "+1555010014",
+    "salary": "125110.00",
+    "joining_date": "2025-04-07",
+    "designation": "Department Manager",
+    "department": "Customer Support",
+    "status": "active"
+}

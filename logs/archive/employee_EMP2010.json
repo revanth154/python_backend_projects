@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2010",
+    "first_name": "Steven",
+    "last_name": "Lopez",
+    "email": "steven.lopez10@company.com",
+    "phone": "+1555020010",
+    "salary": "50811.00",
+    "joining_date": "2026-05-03",
+    "designation": "HR Coordinator",
+    "department": "Product Management",
+    "status": "active"
+}

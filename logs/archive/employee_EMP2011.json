@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2011",
+    "first_name": "John",
+    "last_name": "Moore",
+    "email": "john.moore11@company.com",
+    "phone": "+1555020011",
+    "salary": "56716.00",
+    "joining_date": "2025-08-30",
+    "designation": "Senior Developer",
+    "department": "Human Resources",
+    "status": "active"
+}

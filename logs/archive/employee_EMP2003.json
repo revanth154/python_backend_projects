@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2003",
+    "first_name": "Nancy",
+    "last_name": "Jones",
+    "email": "nancy.jones3@company.com",
+    "phone": "+1555020003",
+    "salary": "69710.00",
+    "joining_date": "2026-02-19",
+    "designation": "Sales Executive",
+    "department": "Customer Support",
+    "status": "active"
+}

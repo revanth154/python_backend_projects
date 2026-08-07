@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2054",
+    "first_name": "Patricia",
+    "last_name": "Taylor",
+    "email": "patricia.taylor54@company.com",
+    "phone": "+1555020054",
+    "salary": "64557.00",
+    "joining_date": "2025-04-20",
+    "designation": "Software Engineer",
+    "department": "Product Management",
+    "status": "active"
+}

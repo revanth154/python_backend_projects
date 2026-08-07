@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2020",
+    "first_name": "Emily",
+    "last_name": "Lee",
+    "email": "emily.lee20@company.com",
+    "phone": "+1555020020",
+    "salary": "65538.00",
+    "joining_date": "2025-05-07",
+    "designation": "Financial Analyst",
+    "department": "Marketing",
+    "status": "active"
+}

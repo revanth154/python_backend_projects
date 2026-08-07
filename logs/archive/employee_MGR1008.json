@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1008",
+    "first_name": "Robert",
+    "last_name": "Allen",
+    "email": "robert.allen8@company.com",
+    "phone": "+1555010008",
+    "salary": "127714.00",
+    "joining_date": "2023-10-29",
+    "designation": "Department Manager",
+    "department": "Human Resources",
+    "status": "active"
+}

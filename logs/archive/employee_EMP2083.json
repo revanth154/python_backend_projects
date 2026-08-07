@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2083",
+    "first_name": "James",
+    "last_name": "Hernandez",
+    "email": "james.hernandez83@company.com",
+    "phone": "+1555020083",
+    "salary": "64965.00",
+    "joining_date": "2025-10-15",
+    "designation": "Support Specialist",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1001",
+    "first_name": "Steven",
+    "last_name": "Anderson",
+    "email": "steven.anderson1@company.com",
+    "phone": "+1555010001",
+    "salary": "91728.00",
+    "joining_date": "2024-02-06",
+    "designation": "Department Manager",
+    "department": "Engineering",
+    "status": "active"
+}

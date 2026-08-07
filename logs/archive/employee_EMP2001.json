@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2001",
+    "first_name": "James",
+    "last_name": "Wilson",
+    "email": "james.wilson1@company.com",
+    "phone": "+1555020001",
+    "salary": "49715.00",
+    "joining_date": "2025-05-14",
+    "designation": "Support Specialist",
+    "department": "Quality Assurance",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2060",
+    "first_name": "Emily",
+    "last_name": "Garcia",
+    "email": "emily.garcia60@company.com",
+    "phone": "+1555020060",
+    "salary": "67561.00",
+    "joining_date": "2026-02-12",
+    "designation": "UI/UX Designer",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

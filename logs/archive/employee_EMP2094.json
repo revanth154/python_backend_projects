@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2094",
+    "first_name": "Jessica",
+    "last_name": "Taylor",
+    "email": "jessica.taylor94@company.com",
+    "phone": "+1555020094",
+    "salary": "73381.00",
+    "joining_date": "2026-02-21",
+    "designation": "Software Engineer",
+    "department": "Customer Support",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2056",
+    "first_name": "Emily",
+    "last_name": "Taylor",
+    "email": "emily.taylor56@company.com",
+    "phone": "+1555020056",
+    "salary": "56452.00",
+    "joining_date": "2025-07-15",
+    "designation": "Software Engineer",
+    "department": "Marketing",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2030",
+    "first_name": "Michael",
+    "last_name": "Anderson",
+    "email": "michael.anderson30@company.com",
+    "phone": "+1555020030",
+    "salary": "74901.00",
+    "joining_date": "2025-04-27",
+    "designation": "Support Specialist",
+    "department": "Engineering",
+    "status": "active"
+}

@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2006",
+    "first_name": "Daniel",
+    "last_name": "Williams",
+    "email": "daniel.williams6@company.com",
+    "phone": "+1555020006",
+    "salary": "45271.00",
+    "joining_date": "2026-02-08",
+    "designation": "Marketing Associate",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

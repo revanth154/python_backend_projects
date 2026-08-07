@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2088",
+    "first_name": "Anthony",
+    "last_name": "Harris",
+    "email": "anthony.harris88@company.com",
+    "phone": "+1555020088",
+    "salary": "50015.00",
+    "joining_date": "2025-04-04",
+    "designation": "Support Specialist",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

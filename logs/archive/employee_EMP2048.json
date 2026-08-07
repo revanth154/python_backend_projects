@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2048",
+    "first_name": "Jane",
+    "last_name": "Taylor",
+    "email": "jane.taylor48@company.com",
+    "phone": "+1555020048",
+    "salary": "57416.00",
+    "joining_date": "2025-08-25",
+    "designation": "Senior Developer",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

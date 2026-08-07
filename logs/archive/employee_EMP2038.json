@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2038",
+    "first_name": "Sandra",
+    "last_name": "Rodriguez",
+    "email": "sandra.rodriguez38@company.com",
+    "phone": "+1555020038",
+    "salary": "52937.00",
+    "joining_date": "2026-05-12",
+    "designation": "UI/UX Designer",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

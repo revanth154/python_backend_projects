@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2090",
+    "first_name": "Donna",
+    "last_name": "Robinson",
+    "email": "donna.robinson90@company.com",
+    "phone": "+1555020090",
+    "salary": "60435.00",
+    "joining_date": "2025-06-28",
+    "designation": "Sales Executive",
+    "department": "Quality Assurance",
+    "status": "active"
+}

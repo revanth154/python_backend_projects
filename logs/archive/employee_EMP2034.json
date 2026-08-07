@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2034",
+    "first_name": "Patricia",
+    "last_name": "Rodriguez",
+    "email": "patricia.rodriguez34@company.com",
+    "phone": "+1555020034",
+    "salary": "58012.00",
+    "joining_date": "2025-09-14",
+    "designation": "Support Specialist",
+    "department": "Quality Assurance",
+    "status": "active"
+}

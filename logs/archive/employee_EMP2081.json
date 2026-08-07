@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2081",
+    "first_name": "Karen",
+    "last_name": "Smith",
+    "email": "karen.smith81@company.com",
+    "phone": "+1555020081",
+    "salary": "56888.00",
+    "joining_date": "2025-12-05",
+    "designation": "QA Tester",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

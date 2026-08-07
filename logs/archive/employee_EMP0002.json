@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP0002",
+    "first_name": "sarvesh",
+    "last_name": "reddy",
+    "email": "sarveshvara@blackroth.in",
+    "phone": "9964873553",
+    "salary": "10000.00",
+    "joining_date": "2026-06-24",
+    "designation": "ADMIN",
+    "department": "Engineering",
+    "status": "active"
+}

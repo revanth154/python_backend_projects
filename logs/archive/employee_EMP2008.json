@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2008",
+    "first_name": "Emily",
+    "last_name": "Thompson",
+    "email": "emily.thompson8@company.com",
+    "phone": "+1555020008",
+    "salary": "49928.00",
+    "joining_date": "2025-10-18",
+    "designation": "HR Coordinator",
+    "department": "Customer Support",
+    "status": "active"
+}

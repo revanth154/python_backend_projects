@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2027",
+    "first_name": "Jessica",
+    "last_name": "Thompson",
+    "email": "jessica.thompson27@company.com",
+    "phone": "+1555020027",
+    "salary": "58412.00",
+    "joining_date": "2025-05-29",
+    "designation": "Legal Counsel",
+    "department": "Engineering",
+    "status": "active"
+}

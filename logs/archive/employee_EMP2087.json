@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2087",
+    "first_name": "Emily",
+    "last_name": "Young",
+    "email": "emily.young87@company.com",
+    "phone": "+1555020087",
+    "salary": "47404.00",
+    "joining_date": "2025-09-11",
+    "designation": "QA Tester",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

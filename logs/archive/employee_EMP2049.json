@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2049",
+    "first_name": "Patricia",
+    "last_name": "Gonzalez",
+    "email": "patricia.gonzalez49@company.com",
+    "phone": "+1555020049",
+    "salary": "61501.00",
+    "joining_date": "2025-07-01",
+    "designation": "Legal Counsel",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

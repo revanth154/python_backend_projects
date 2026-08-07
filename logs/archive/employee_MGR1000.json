@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1000",
+    "first_name": "James",
+    "last_name": "Lee",
+    "email": "james.lee0@company.com",
+    "phone": "+1555010000",
+    "salary": "109869.00",
+    "joining_date": "2025-05-31",
+    "designation": "Department Manager",
+    "department": "Customer Support",
+    "status": "active"
+}

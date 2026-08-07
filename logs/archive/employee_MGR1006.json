@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1006",
+    "first_name": "Steven",
+    "last_name": "Davis",
+    "email": "steven.davis6@company.com",
+    "phone": "+1555010006",
+    "salary": "147809.00",
+    "joining_date": "2025-05-08",
+    "designation": "Department Manager",
+    "department": "Operations & Logistics",
+    "status": "active"
+}

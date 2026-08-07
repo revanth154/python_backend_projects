@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2071",
+    "first_name": "Emily",
+    "last_name": "Williams",
+    "email": "emily.williams71@company.com",
+    "phone": "+1555020071",
+    "salary": "52943.00",
+    "joining_date": "2026-06-14",
+    "designation": "HR Coordinator",
+    "department": "Quality Assurance",
+    "status": "active"
+}

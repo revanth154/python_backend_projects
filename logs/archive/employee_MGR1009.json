@@ -1,0 +1,12 @@
+{
+    "employee_id": "MGR1009",
+    "first_name": "Donna",
+    "last_name": "Anderson",
+    "email": "donna.anderson9@company.com",
+    "phone": "+1555010009",
+    "salary": "146268.00",
+    "joining_date": "2024-09-04",
+    "designation": "Department Manager",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

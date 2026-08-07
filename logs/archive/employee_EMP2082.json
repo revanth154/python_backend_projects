@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2082",
+    "first_name": "Emily",
+    "last_name": "Walker",
+    "email": "emily.walker82@company.com",
+    "phone": "+1555020082",
+    "salary": "65529.00",
+    "joining_date": "2025-02-19",
+    "designation": "Legal Counsel",
+    "department": "Legal & Compliance",
+    "status": "active"
+}

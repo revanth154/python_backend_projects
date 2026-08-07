@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2096",
+    "first_name": "Matthew",
+    "last_name": "Young",
+    "email": "matthew.young96@company.com",
+    "phone": "+1555020096",
+    "salary": "78102.00",
+    "joining_date": "2026-02-26",
+    "designation": "Legal Counsel",
+    "department": "Sales",
+    "status": "active"
+}

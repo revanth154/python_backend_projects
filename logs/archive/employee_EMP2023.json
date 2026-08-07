@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2023",
+    "first_name": "Daniel",
+    "last_name": "Jackson",
+    "email": "daniel.jackson23@company.com",
+    "phone": "+1555020023",
+    "salary": "73344.00",
+    "joining_date": "2025-07-23",
+    "designation": "Legal Counsel",
+    "department": "Sales",
+    "status": "active"
+}

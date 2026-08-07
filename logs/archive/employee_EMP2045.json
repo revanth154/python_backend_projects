@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2045",
+    "first_name": "Sandra",
+    "last_name": "Moore",
+    "email": "sandra.moore45@company.com",
+    "phone": "+1555020045",
+    "salary": "63244.00",
+    "joining_date": "2025-09-08",
+    "designation": "UI/UX Designer",
+    "department": "Finance & Payroll",
+    "status": "active"
+}

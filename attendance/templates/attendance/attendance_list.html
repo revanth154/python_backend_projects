@@ -1,0 +1,78 @@
+{% extends 'employees/base.html' %}
+
+{% block title %}Attendance Log{% endblock %}
+{% block header %}Attendance Log{% endblock %}
+
+{% block content %}
+<!-- Search and Filter Bar -->
+<form method="GET" class="filter-bar">
+    <div class="form-group" style="margin-bottom: 0; flex: 2;">
+        <label for="search">Search Employee</label>
+        <input type="text" name="search" id="search" class="form-control" placeholder="Search by name or Employee ID..." value="{{ search }}">
+    </div>
+    <div class="form-group" style="margin-bottom: 0; flex: 1;">
+        <label for="status">Status</label>
+        <select name="status" id="status" class="form-control">
+            <option value="">All Statuses</option>
+            <option value="present" {% if selected_status == 'present' %}selected{% endif %}>Present</option>
+            <option value="absent" {% if selected_status == 'absent' %}selected{% endif %}>Absent</option>
+            <option value="leave" {% if selected_status == 'leave' %}selected{% endif %}>On Leave</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-secondary" style="margin-bottom: 4px;">Search</button>
+    <a href="{% url 'attendance:attendance_list' %}" class="btn btn-secondary" style="margin-bottom: 4px;">Clear</a>
+</form>
+
+<div class="card">
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Employee Name</th>
+                    <th>Department</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for attendance in page_obj %}
+                <tr>
+                    <td style="font-weight: 600; color: var(--primary-color);">{{ attendance.employee.employee_id }}</td>
+                    <td>{{ attendance.employee.first_name }} {{ attendance.employee.last_name }}</td>
+                    <td>{{ attendance.employee.department.name }}</td>
+                    <td>{{ attendance.date|date:"d M Y" }}</td>
+                    <td>
+                        <span class="status-badge status-{% if attendance.status == 'present' %}active{% elif attendance.status == 'absent' %}inactive{% else %}warning{% endif %}" style="text-transform: capitalize;">
+                            {{ attendance.status }}
+                        </span>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="5" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                        No attendance records found.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    {% if page_obj.has_other_pages %}
+    <div class="pagination" style="display: flex; gap: 0.5rem; justify-content: center; align-items: center; margin-top: 1.5rem;">
+        {% if page_obj.has_previous %}
+        <a href="?page=1&search={{ search }}&status={{ selected_status }}" class="page-link">First</a>
+        <a href="?page={{ page_obj.previous_page_number }}&search={{ search }}&status={{ selected_status }}" class="page-link">Previous</a>
+        {% endif %}
+        
+        <span class="page-link active">Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>
+
+        {% if page_obj.has_next %}
+        <a href="?page={{ page_obj.next_page_number }}&search={{ search }}&status={{ selected_status }}" class="page-link">Next</a>
+        <a href="?page={{ page_obj.paginator.num_pages }}&search={{ search }}&status={{ selected_status }}" class="page-link">Last</a>
+        {% endif %}
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

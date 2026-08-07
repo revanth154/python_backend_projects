@@ -1,0 +1,12 @@
+{
+    "employee_id": "EMP2051",
+    "first_name": "James",
+    "last_name": "Walker",
+    "email": "james.walker51@company.com",
+    "phone": "+1555020051",
+    "salary": "49340.00",
+    "joining_date": "2025-07-22",
+    "designation": "UI/UX Designer",
+    "department": "Product Management",
+    "status": "active"
+}

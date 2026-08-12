@@ -1,0 +1,12 @@
+{% extends "performance/base.html" %}
+{% block title %}Publish Final Rating{% endblock %}
+{% block content %}
+<h2>Publish Final Rating — {{ review.employee }}</h2>
+<div class="card p-4 bg-white">
+    <p>Self: {{ review.self_rating|default:"—" }} | Manager: {{ review.manager_rating|default:"—" }}</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-success">Compute & Publish Final Rating</button>
+    </form>
+</div>
+{% endblock %}

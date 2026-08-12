@@ -1,0 +1,10 @@
+{% extends "performance/base.html" %}
+{% block title %}Assign Goal{% endblock %}
+{% block content %}
+<h2>Assign KPI / OKR / Goal</h2>
+<form method="post" class="card p-4 bg-white">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Assign Goal</button>
+</form>
+{% endblock %}

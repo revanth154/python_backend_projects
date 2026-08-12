@@ -1,0 +1,24 @@
+{% extends "performance/base.html" %}
+{% block title %}Goals{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Goals</h2>
+    {% if request.user.employee.role == 'manager' or request.user.employee.role == 'hr' or request.user.employee.role == 'admin' %}
+    <a class="btn btn-primary" href="{% url 'goal_assign' %}">Assign New Goal</a>
+    {% endif %}
+</div>
+<table class="table table-bordered bg-white">
+    <thead><tr><th>Employee</th><th>Title</th><th>Type</th><th>Cycle</th><th>Weightage</th><th>Status</th><th>Self</th><th>Manager</th></tr></thead>
+    <tbody>
+    {% for g in goals %}
+        <tr>
+            <td>{{ g.employee }}</td><td>{{ g.title }}</td><td>{{ g.get_goal_type_display }}</td>
+            <td>{{ g.performance_cycle }}</td><td>{{ g.weightage }}%</td><td>{{ g.get_status_display }}</td>
+            <td>{{ g.self_rating|default:"—" }}</td><td>{{ g.manager_rating|default:"—" }}</td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="8" class="text-center text-muted">No goals yet.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

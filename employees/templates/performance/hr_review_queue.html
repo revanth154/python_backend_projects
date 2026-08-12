@@ -1,0 +1,19 @@
+{% extends "performance/base.html" %}
+{% block title %}HR Review Queue{% endblock %}
+{% block content %}
+<h2>HR Review Queue</h2>
+<table class="table table-bordered bg-white">
+    <thead><tr><th>Employee</th><th>Cycle</th><th>Self</th><th>Manager</th><th>Action</th></tr></thead>
+    <tbody>
+    {% for r in reviews %}
+        <tr>
+            <td>{{ r.employee }}</td><td>{{ r.performance_cycle }}</td>
+            <td>{{ r.self_rating|default:"—" }}</td><td>{{ r.manager_rating|default:"—" }}</td>
+            <td><a href="{% url 'hr_review_detail' r.id %}">Review</a></td>
+        </tr>
+    {% empty %}
+        <tr><td colspan="5" class="text-center text-muted">Nothing pending HR review.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

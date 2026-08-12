@@ -1,0 +1,18 @@
+{% extends "performance/base.html" %}
+{% block title %}Self Appraisal{% endblock %}
+{% block content %}
+<h2>Self Appraisal — {{ cycle.cycle_name }}</h2>
+<form method="post" class="card p-4 bg-white">
+    {% csrf_token %}
+    {{ formset.management_form }}
+    {% for form in formset %}
+        <div class="border-bottom pb-3 mb-3">
+            <h5>{{ form.instance.title }}</h5>
+            {{ form.as_p }}
+        </div>
+    {% endfor %}
+    <h5>Overall Comments</h5>
+    {{ overall_form.as_p }}
+    <button type="submit" class="btn btn-primary">Submit Self Appraisal</button>
+</form>
+{% endblock %}

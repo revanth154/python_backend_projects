@@ -1,0 +1,10 @@
+{% extends "performance/base.html" %}
+{% block title %}Promotion Recommendation{% endblock %}
+{% block content %}
+<h2>Promotion Recommendation — {{ review.employee }}</h2>
+<form method="post" class="card p-4 bg-white">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Save Recommendation</button>
+</form>
+{% endblock %}

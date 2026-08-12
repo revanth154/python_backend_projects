@@ -1,0 +1,66 @@
+{% extends "performance/base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Performance Dashboard</h2>
+{% if active_cycle %}
+<p class="text-muted">Active cycle: <strong>{{ active_cycle.cycle_name }}</strong> ({{ active_cycle.start_date }} - {{ active_cycle.end_date }})</p>
+{% else %}
+<div class="alert alert-warning">No active performance cycle. Create one in the admin panel.</div>
+{% endif %}
+
+{% if role == 'hr' or role == 'admin' %}
+    <div class="row g-3 mb-4">
+        <div class="col-md-3"><div class="card p-3"><h6>Total Reviews</h6><h3>{{ total_reviews }}</h3></div></div>
+        <div class="col-md-3"><div class="card p-3"><h6>Completed</h6><h3>{{ completed_reviews }}</h3></div></div>
+        <div class="col-md-3"><div class="card p-3"><h6>Pending</h6><h3>{{ pending_reviews }}</h3></div></div>
+        <div class="col-md-3"><div class="card p-3"><h6>Avg Final Rating</h6><h3>{{ avg_final_rating|floatformat:2|default:"—" }}</h3></div></div>
+    </div>
+    <div class="row g-3 mb-4">
+        <div class="col-md-6"><div class="card p-3"><h6>Promotions Pending</h6><h3>{{ promotions_pending }}</h3></div></div>
+        <div class="col-md-6"><div class="card p-3"><h6>Increments Pending</h6><h3>{{ increments_pending }}</h3></div></div>
+    </div>
+    <h4>By Department</h4>
+    <table class="table table-bordered bg-white">
+        <thead><tr><th>Department</th><th>Avg Rating</th><th>Count</th></tr></thead>
+        <tbody>
+        {% for row in by_department %}
+            <tr><td>{{ row.employee__department__name|default:"—" }}</td><td>{{ row.avg_rating|floatformat:2|default:"—" }}</td><td>{{ row.count }}</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    {% if active_cycle %}
+    <a class="btn btn-primary" href="{% url 'performance_report' active_cycle.id %}">Download CSV Report</a>
+    {% endif %}
+
+{% elif role == 'manager' %}
+    <h4>Pending Manager Evaluations: {{ pending_evaluations }}</h4>
+    <table class="table table-bordered bg-white">
+        <thead><tr><th>Employee</th><th>Status</th><th>Self Rating</th><th>Action</th></tr></thead>
+        <tbody>
+        {% for r in team_reviews %}
+            <tr>
+                <td>{{ r.employee }}</td><td>{{ r.get_status_display }}</td><td>{{ r.self_rating|default:"—" }}</td>
+                <td><a href="{% url 'manager_evaluation' r.employee.id r.performance_cycle.id %}">Evaluate</a></td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+{% else %}
+    <h4>My Goals</h4>
+    <table class="table table-bordered bg-white">
+        <thead><tr><th>Title</th><th>Type</th><th>Weightage</th><th>Self Rating</th><th>Manager Rating</th></tr></thead>
+        <tbody>
+        {% for g in my_goals %}
+            <tr><td>{{ g.title }}</td><td>{{ g.get_goal_type_display }}</td><td>{{ g.weightage }}%</td><td>{{ g.self_rating|default:"—" }}</td><td>{{ g.manager_rating|default:"—" }}</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    {% if active_cycle %}
+    <a class="btn btn-primary" href="{% url 'self_appraisal' active_cycle.id %}">Submit Self Appraisal</a>
+    {% endif %}
+    {% if my_review %}
+    <p class="mt-3">Final Rating: <strong>{{ my_review.final_rating|default:"Not yet published" }}</strong></p>
+    {% endif %}
+{% endif %}
+{% endblock %}

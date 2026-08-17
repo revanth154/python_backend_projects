@@ -1,0 +1,10 @@
+[run]
+source = notifications_workflow
+omit =
+    */migrations/*
+    */tests/*
+    */apps.py
+
+[report]
+fail_under = 90
+show_missing = True

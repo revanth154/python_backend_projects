@@ -1,0 +1,49 @@
+{
+  "name": "hrms-dashboard-analytics-audit",
+  "version": "1.0.0",
+  "description": "HRMS Dashboard, Analytics & Audit System - Backend Sprint 9 (Dashboard & Analytics Module)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["hrms", "dashboard", "analytics", "audit", "express", "mongodb"],
+  "author": "HRMS Backend Team",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "express-rate-limit": "^7.4.0",
+    "pdfkit": "^0.15.0",
+    "exceljs": "^4.4.0",
+    "express-async-errors": "^3.1.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "mongodb-memory-server": "^9.4.0",
+    "nodemon": "^3.1.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 80,
+        "functions": 90,
+        "lines": 90,
+        "statements": 90
+      }
+    }
+  }
+}

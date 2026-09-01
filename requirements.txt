@@ -1,0 +1,6 @@
+Django>=4.2,<5.1
+djangorestframework>=3.14
+pytest>=7.4
+pytest-django>=4.5
+pytest-xdist>=3.5      # -n auto, needed to actually run concurrency tests in parallel workers
+requests>=2.31          # used by scripts/concurrency_smoke_test.py

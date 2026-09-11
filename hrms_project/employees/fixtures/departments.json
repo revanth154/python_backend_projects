@@ -1,0 +1,92 @@
+[
+  {
+    "model": "employees.department",
+    "pk": 1,
+    "fields": {
+      "name": "Engineering",
+      "code": "ENG1",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 2,
+    "fields": {
+      "name": "Human Resources",
+      "code": "HUM2",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 3,
+    "fields": {
+      "name": "Sales",
+      "code": "SAL3",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 4,
+    "fields": {
+      "name": "Marketing",
+      "code": "MAR4",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 5,
+    "fields": {
+      "name": "Finance",
+      "code": "FIN5",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 6,
+    "fields": {
+      "name": "Customer Support",
+      "code": "CUS6",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 7,
+    "fields": {
+      "name": "Legal",
+      "code": "LEG7",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 8,
+    "fields": {
+      "name": "Operations",
+      "code": "OPE8",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 9,
+    "fields": {
+      "name": "IT Infrastructure",
+      "code": "IT 9",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.department",
+    "pk": 10,
+    "fields": {
+      "name": "Product",
+      "code": "PRO10",
+      "created_at": "2023-01-01T09:00:00Z"
+    }
+  }
+]

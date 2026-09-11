@@ -1,0 +1,1702 @@
+[
+  {
+    "model": "employees.employee",
+    "pk": 1,
+    "fields": {
+      "employee_id": "EMP0001",
+      "first_name": "Sara",
+      "last_name": "Das",
+      "email": "sara.das1@hrms-demo.com",
+      "department": 1,
+      "salary": "50900.00",
+      "joining_date": "2020-10-12",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 2,
+    "fields": {
+      "employee_id": "EMP0002",
+      "first_name": "Tara",
+      "last_name": "Gupta",
+      "email": "tara.gupta2@hrms-demo.com",
+      "department": 2,
+      "salary": "116400.00",
+      "joining_date": "2023-04-24",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 3,
+    "fields": {
+      "employee_id": "EMP0003",
+      "first_name": "Vivaan",
+      "last_name": "Sharma",
+      "email": "vivaan.sharma3@hrms-demo.com",
+      "department": 3,
+      "salary": "74700.00",
+      "joining_date": "2020-07-10",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 4,
+    "fields": {
+      "employee_id": "EMP0004",
+      "first_name": "Sara",
+      "last_name": "Sharma",
+      "email": "sara.sharma4@hrms-demo.com",
+      "department": 4,
+      "salary": "70700.00",
+      "joining_date": "2023-02-23",
+      "is_manager": true,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 5,
+    "fields": {
+      "employee_id": "EMP0005",
+      "first_name": "Tara",
+      "last_name": "Kapoor",
+      "email": "tara.kapoor5@hrms-demo.com",
+      "department": 5,
+      "salary": "121900.00",
+      "joining_date": "2021-03-27",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 6,
+    "fields": {
+      "employee_id": "EMP0006",
+      "first_name": "Sam",
+      "last_name": "Chopra",
+      "email": "sam.chopra6@hrms-demo.com",
+      "department": 6,
+      "salary": "62600.00",
+      "joining_date": "2020-01-14",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 7,
+    "fields": {
+      "employee_id": "EMP0007",
+      "first_name": "Neha",
+      "last_name": "Rao",
+      "email": "neha.rao7@hrms-demo.com",
+      "department": 7,
+      "salary": "61800.00",
+      "joining_date": "2021-07-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 8,
+    "fields": {
+      "employee_id": "EMP0008",
+      "first_name": "Rohan",
+      "last_name": "Rao",
+      "email": "rohan.rao8@hrms-demo.com",
+      "department": 8,
+      "salary": "48900.00",
+      "joining_date": "2020-07-28",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 9,
+    "fields": {
+      "employee_id": "EMP0009",
+      "first_name": "Karan",
+      "last_name": "Iyer",
+      "email": "karan.iyer9@hrms-demo.com",
+      "department": 9,
+      "salary": "100400.00",
+      "joining_date": "2022-01-05",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 10,
+    "fields": {
+      "employee_id": "EMP0010",
+      "first_name": "Zoe",
+      "last_name": "Chopra",
+      "email": "zoe.chopra10@hrms-demo.com",
+      "department": 10,
+      "salary": "124000.00",
+      "joining_date": "2020-03-29",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 11,
+    "fields": {
+      "employee_id": "EMP0011",
+      "first_name": "Tara",
+      "last_name": "Iyer",
+      "email": "tara.iyer11@hrms-demo.com",
+      "department": 1,
+      "salary": "46100.00",
+      "joining_date": "2022-02-14",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 12,
+    "fields": {
+      "employee_id": "EMP0012",
+      "first_name": "Tara",
+      "last_name": "Bhat",
+      "email": "tara.bhat12@hrms-demo.com",
+      "department": 2,
+      "salary": "104000.00",
+      "joining_date": "2023-07-11",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 13,
+    "fields": {
+      "employee_id": "EMP0013",
+      "first_name": "Sam",
+      "last_name": "Nair",
+      "email": "sam.nair13@hrms-demo.com",
+      "department": 3,
+      "salary": "39300.00",
+      "joining_date": "2020-05-22",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 14,
+    "fields": {
+      "employee_id": "EMP0014",
+      "first_name": "Sara",
+      "last_name": "Bhat",
+      "email": "sara.bhat14@hrms-demo.com",
+      "department": 4,
+      "salary": "77600.00",
+      "joining_date": "2020-06-12",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 15,
+    "fields": {
+      "employee_id": "EMP0015",
+      "first_name": "Diya",
+      "last_name": "Joshi",
+      "email": "diya.joshi15@hrms-demo.com",
+      "department": 5,
+      "salary": "122800.00",
+      "joining_date": "2021-07-23",
+      "is_manager": true,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 16,
+    "fields": {
+      "employee_id": "EMP0016",
+      "first_name": "Priya",
+      "last_name": "Reddy",
+      "email": "priya.reddy16@hrms-demo.com",
+      "department": 6,
+      "salary": "102700.00",
+      "joining_date": "2022-01-28",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 17,
+    "fields": {
+      "employee_id": "EMP0017",
+      "first_name": "Rohan",
+      "last_name": "Chopra",
+      "email": "rohan.chopra17@hrms-demo.com",
+      "department": 7,
+      "salary": "44600.00",
+      "joining_date": "2023-10-31",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 18,
+    "fields": {
+      "employee_id": "EMP0018",
+      "first_name": "Zoe",
+      "last_name": "Reddy",
+      "email": "zoe.reddy18@hrms-demo.com",
+      "department": 8,
+      "salary": "80100.00",
+      "joining_date": "2022-12-29",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 19,
+    "fields": {
+      "employee_id": "EMP0019",
+      "first_name": "Meera",
+      "last_name": "Singh",
+      "email": "meera.singh19@hrms-demo.com",
+      "department": 9,
+      "salary": "85200.00",
+      "joining_date": "2022-02-16",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 20,
+    "fields": {
+      "employee_id": "EMP0020",
+      "first_name": "Tara",
+      "last_name": "Das",
+      "email": "tara.das20@hrms-demo.com",
+      "department": 10,
+      "salary": "41400.00",
+      "joining_date": "2021-10-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 21,
+    "fields": {
+      "employee_id": "EMP0021",
+      "first_name": "Sara",
+      "last_name": "Verma",
+      "email": "sara.verma21@hrms-demo.com",
+      "department": 1,
+      "salary": "112100.00",
+      "joining_date": "2021-10-08",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 22,
+    "fields": {
+      "employee_id": "EMP0022",
+      "first_name": "Ishaan",
+      "last_name": "Gupta",
+      "email": "ishaan.gupta22@hrms-demo.com",
+      "department": 2,
+      "salary": "146100.00",
+      "joining_date": "2021-03-08",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 23,
+    "fields": {
+      "employee_id": "EMP0023",
+      "first_name": "Arjun",
+      "last_name": "Nair",
+      "email": "arjun.nair23@hrms-demo.com",
+      "department": 3,
+      "salary": "132200.00",
+      "joining_date": "2023-09-04",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 24,
+    "fields": {
+      "employee_id": "EMP0024",
+      "first_name": "Karan",
+      "last_name": "Singh",
+      "email": "karan.singh24@hrms-demo.com",
+      "department": 4,
+      "salary": "84200.00",
+      "joining_date": "2020-10-19",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 25,
+    "fields": {
+      "employee_id": "EMP0025",
+      "first_name": "Kabir",
+      "last_name": "Das",
+      "email": "kabir.das25@hrms-demo.com",
+      "department": 5,
+      "salary": "140300.00",
+      "joining_date": "2023-02-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 26,
+    "fields": {
+      "employee_id": "EMP0026",
+      "first_name": "Ishaan",
+      "last_name": "Kapoor",
+      "email": "ishaan.kapoor26@hrms-demo.com",
+      "department": 6,
+      "salary": "111700.00",
+      "joining_date": "2023-04-10",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 27,
+    "fields": {
+      "employee_id": "EMP0027",
+      "first_name": "Priya",
+      "last_name": "Das",
+      "email": "priya.das27@hrms-demo.com",
+      "department": 7,
+      "salary": "134300.00",
+      "joining_date": "2020-10-10",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 28,
+    "fields": {
+      "employee_id": "EMP0028",
+      "first_name": "Riya",
+      "last_name": "Gupta",
+      "email": "riya.gupta28@hrms-demo.com",
+      "department": 8,
+      "salary": "52400.00",
+      "joining_date": "2020-04-06",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 29,
+    "fields": {
+      "employee_id": "EMP0029",
+      "first_name": "Kabir",
+      "last_name": "Reddy",
+      "email": "kabir.reddy29@hrms-demo.com",
+      "department": 9,
+      "salary": "116400.00",
+      "joining_date": "2023-10-25",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 30,
+    "fields": {
+      "employee_id": "EMP0030",
+      "first_name": "Zoe",
+      "last_name": "Gupta",
+      "email": "zoe.gupta30@hrms-demo.com",
+      "department": 10,
+      "salary": "108100.00",
+      "joining_date": "2022-02-27",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 31,
+    "fields": {
+      "employee_id": "EMP0031",
+      "first_name": "Zoe",
+      "last_name": "Singh",
+      "email": "zoe.singh31@hrms-demo.com",
+      "department": 1,
+      "salary": "81400.00",
+      "joining_date": "2022-12-19",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 32,
+    "fields": {
+      "employee_id": "EMP0032",
+      "first_name": "Tara",
+      "last_name": "Sharma",
+      "email": "tara.sharma32@hrms-demo.com",
+      "department": 2,
+      "salary": "53400.00",
+      "joining_date": "2023-10-25",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 33,
+    "fields": {
+      "employee_id": "EMP0033",
+      "first_name": "Tara",
+      "last_name": "Chopra",
+      "email": "tara.chopra33@hrms-demo.com",
+      "department": 3,
+      "salary": "99600.00",
+      "joining_date": "2023-08-05",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 34,
+    "fields": {
+      "employee_id": "EMP0034",
+      "first_name": "Diya",
+      "last_name": "Bhat",
+      "email": "diya.bhat34@hrms-demo.com",
+      "department": 4,
+      "salary": "62300.00",
+      "joining_date": "2022-06-09",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 35,
+    "fields": {
+      "employee_id": "EMP0035",
+      "first_name": "Yash",
+      "last_name": "Sharma",
+      "email": "yash.sharma35@hrms-demo.com",
+      "department": 5,
+      "salary": "132500.00",
+      "joining_date": "2021-06-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 36,
+    "fields": {
+      "employee_id": "EMP0036",
+      "first_name": "Meera",
+      "last_name": "Iyer",
+      "email": "meera.iyer36@hrms-demo.com",
+      "department": 6,
+      "salary": "91100.00",
+      "joining_date": "2023-07-04",
+      "is_manager": true,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 37,
+    "fields": {
+      "employee_id": "EMP0037",
+      "first_name": "Dev",
+      "last_name": "Nair",
+      "email": "dev.nair37@hrms-demo.com",
+      "department": 7,
+      "salary": "106500.00",
+      "joining_date": "2020-11-09",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 38,
+    "fields": {
+      "employee_id": "EMP0038",
+      "first_name": "Meera",
+      "last_name": "Sharma",
+      "email": "meera.sharma38@hrms-demo.com",
+      "department": 8,
+      "salary": "96300.00",
+      "joining_date": "2023-05-11",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 39,
+    "fields": {
+      "employee_id": "EMP0039",
+      "first_name": "Riya",
+      "last_name": "Sharma",
+      "email": "riya.sharma39@hrms-demo.com",
+      "department": 9,
+      "salary": "104300.00",
+      "joining_date": "2020-08-17",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 40,
+    "fields": {
+      "employee_id": "EMP0040",
+      "first_name": "Anaya",
+      "last_name": "Das",
+      "email": "anaya.das40@hrms-demo.com",
+      "department": 10,
+      "salary": "79300.00",
+      "joining_date": "2020-04-28",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 41,
+    "fields": {
+      "employee_id": "EMP0041",
+      "first_name": "Sam",
+      "last_name": "Gupta",
+      "email": "sam.gupta41@hrms-demo.com",
+      "department": 1,
+      "salary": "129500.00",
+      "joining_date": "2020-06-24",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 42,
+    "fields": {
+      "employee_id": "EMP0042",
+      "first_name": "Aditi",
+      "last_name": "Khan",
+      "email": "aditi.khan42@hrms-demo.com",
+      "department": 2,
+      "salary": "127300.00",
+      "joining_date": "2020-09-19",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 43,
+    "fields": {
+      "employee_id": "EMP0043",
+      "first_name": "Tara",
+      "last_name": "Reddy",
+      "email": "tara.reddy43@hrms-demo.com",
+      "department": 3,
+      "salary": "138000.00",
+      "joining_date": "2021-06-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 44,
+    "fields": {
+      "employee_id": "EMP0044",
+      "first_name": "Zoe",
+      "last_name": "Kapoor",
+      "email": "zoe.kapoor44@hrms-demo.com",
+      "department": 4,
+      "salary": "140400.00",
+      "joining_date": "2021-03-09",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 45,
+    "fields": {
+      "employee_id": "EMP0045",
+      "first_name": "Rohan",
+      "last_name": "Bhat",
+      "email": "rohan.bhat45@hrms-demo.com",
+      "department": 5,
+      "salary": "106400.00",
+      "joining_date": "2022-03-28",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 46,
+    "fields": {
+      "employee_id": "EMP0046",
+      "first_name": "Yash",
+      "last_name": "Singh",
+      "email": "yash.singh46@hrms-demo.com",
+      "department": 6,
+      "salary": "80700.00",
+      "joining_date": "2020-09-04",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 47,
+    "fields": {
+      "employee_id": "EMP0047",
+      "first_name": "Sara",
+      "last_name": "Gupta",
+      "email": "sara.gupta47@hrms-demo.com",
+      "department": 7,
+      "salary": "34300.00",
+      "joining_date": "2021-11-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 48,
+    "fields": {
+      "employee_id": "EMP0048",
+      "first_name": "Sam",
+      "last_name": "Das",
+      "email": "sam.das48@hrms-demo.com",
+      "department": 8,
+      "salary": "75100.00",
+      "joining_date": "2023-04-20",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 49,
+    "fields": {
+      "employee_id": "EMP0049",
+      "first_name": "Aarav",
+      "last_name": "Gupta",
+      "email": "aarav.gupta49@hrms-demo.com",
+      "department": 9,
+      "salary": "42000.00",
+      "joining_date": "2023-07-16",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 50,
+    "fields": {
+      "employee_id": "EMP0050",
+      "first_name": "Sara",
+      "last_name": "Gupta",
+      "email": "sara.gupta50@hrms-demo.com",
+      "department": 10,
+      "salary": "97600.00",
+      "joining_date": "2020-03-05",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 51,
+    "fields": {
+      "employee_id": "EMP0051",
+      "first_name": "Aditi",
+      "last_name": "Das",
+      "email": "aditi.das51@hrms-demo.com",
+      "department": 1,
+      "salary": "129400.00",
+      "joining_date": "2021-07-24",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 52,
+    "fields": {
+      "employee_id": "EMP0052",
+      "first_name": "Rohan",
+      "last_name": "Khan",
+      "email": "rohan.khan52@hrms-demo.com",
+      "department": 2,
+      "salary": "148000.00",
+      "joining_date": "2023-03-15",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 53,
+    "fields": {
+      "employee_id": "EMP0053",
+      "first_name": "Riya",
+      "last_name": "Das",
+      "email": "riya.das53@hrms-demo.com",
+      "department": 3,
+      "salary": "113300.00",
+      "joining_date": "2022-08-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 54,
+    "fields": {
+      "employee_id": "EMP0054",
+      "first_name": "Rohan",
+      "last_name": "Iyer",
+      "email": "rohan.iyer54@hrms-demo.com",
+      "department": 4,
+      "salary": "118200.00",
+      "joining_date": "2020-07-17",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 55,
+    "fields": {
+      "employee_id": "EMP0055",
+      "first_name": "Priya",
+      "last_name": "Kapoor",
+      "email": "priya.kapoor55@hrms-demo.com",
+      "department": 5,
+      "salary": "125600.00",
+      "joining_date": "2022-04-21",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 56,
+    "fields": {
+      "employee_id": "EMP0056",
+      "first_name": "Vivaan",
+      "last_name": "Iyer",
+      "email": "vivaan.iyer56@hrms-demo.com",
+      "department": 6,
+      "salary": "112400.00",
+      "joining_date": "2020-05-04",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 57,
+    "fields": {
+      "employee_id": "EMP0057",
+      "first_name": "Arjun",
+      "last_name": "Iyer",
+      "email": "arjun.iyer57@hrms-demo.com",
+      "department": 7,
+      "salary": "69200.00",
+      "joining_date": "2021-05-24",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 58,
+    "fields": {
+      "employee_id": "EMP0058",
+      "first_name": "Rohan",
+      "last_name": "Singh",
+      "email": "rohan.singh58@hrms-demo.com",
+      "department": 8,
+      "salary": "116400.00",
+      "joining_date": "2020-10-14",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 59,
+    "fields": {
+      "employee_id": "EMP0059",
+      "first_name": "Meera",
+      "last_name": "Chopra",
+      "email": "meera.chopra59@hrms-demo.com",
+      "department": 9,
+      "salary": "81100.00",
+      "joining_date": "2022-08-05",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 60,
+    "fields": {
+      "employee_id": "EMP0060",
+      "first_name": "Aditi",
+      "last_name": "Singh",
+      "email": "aditi.singh60@hrms-demo.com",
+      "department": 10,
+      "salary": "50000.00",
+      "joining_date": "2023-02-01",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 61,
+    "fields": {
+      "employee_id": "EMP0061",
+      "first_name": "Vivaan",
+      "last_name": "Sharma",
+      "email": "vivaan.sharma61@hrms-demo.com",
+      "department": 1,
+      "salary": "78400.00",
+      "joining_date": "2020-07-10",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 62,
+    "fields": {
+      "employee_id": "EMP0062",
+      "first_name": "Meera",
+      "last_name": "Kapoor",
+      "email": "meera.kapoor62@hrms-demo.com",
+      "department": 2,
+      "salary": "128500.00",
+      "joining_date": "2022-09-21",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 63,
+    "fields": {
+      "employee_id": "EMP0063",
+      "first_name": "Rohan",
+      "last_name": "Joshi",
+      "email": "rohan.joshi63@hrms-demo.com",
+      "department": 3,
+      "salary": "63700.00",
+      "joining_date": "2020-04-30",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 64,
+    "fields": {
+      "employee_id": "EMP0064",
+      "first_name": "Karan",
+      "last_name": "Sharma",
+      "email": "karan.sharma64@hrms-demo.com",
+      "department": 4,
+      "salary": "84300.00",
+      "joining_date": "2022-03-10",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 65,
+    "fields": {
+      "employee_id": "EMP0065",
+      "first_name": "Yash",
+      "last_name": "Bhat",
+      "email": "yash.bhat65@hrms-demo.com",
+      "department": 5,
+      "salary": "143800.00",
+      "joining_date": "2022-05-16",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 66,
+    "fields": {
+      "employee_id": "EMP0066",
+      "first_name": "Riya",
+      "last_name": "Khan",
+      "email": "riya.khan66@hrms-demo.com",
+      "department": 6,
+      "salary": "90700.00",
+      "joining_date": "2021-01-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 67,
+    "fields": {
+      "employee_id": "EMP0067",
+      "first_name": "Rohan",
+      "last_name": "Verma",
+      "email": "rohan.verma67@hrms-demo.com",
+      "department": 7,
+      "salary": "141000.00",
+      "joining_date": "2023-04-01",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 68,
+    "fields": {
+      "employee_id": "EMP0068",
+      "first_name": "Vivaan",
+      "last_name": "Rao",
+      "email": "vivaan.rao68@hrms-demo.com",
+      "department": 8,
+      "salary": "40200.00",
+      "joining_date": "2020-04-27",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 69,
+    "fields": {
+      "employee_id": "EMP0069",
+      "first_name": "Sam",
+      "last_name": "Mehta",
+      "email": "sam.mehta69@hrms-demo.com",
+      "department": 9,
+      "salary": "138700.00",
+      "joining_date": "2022-10-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 70,
+    "fields": {
+      "employee_id": "EMP0070",
+      "first_name": "Meera",
+      "last_name": "Verma",
+      "email": "meera.verma70@hrms-demo.com",
+      "department": 10,
+      "salary": "46400.00",
+      "joining_date": "2022-11-06",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 71,
+    "fields": {
+      "employee_id": "EMP0071",
+      "first_name": "Meera",
+      "last_name": "Gupta",
+      "email": "meera.gupta71@hrms-demo.com",
+      "department": 1,
+      "salary": "43900.00",
+      "joining_date": "2023-05-03",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 72,
+    "fields": {
+      "employee_id": "EMP0072",
+      "first_name": "Sara",
+      "last_name": "Joshi",
+      "email": "sara.joshi72@hrms-demo.com",
+      "department": 2,
+      "salary": "146600.00",
+      "joining_date": "2020-09-02",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 73,
+    "fields": {
+      "employee_id": "EMP0073",
+      "first_name": "Sara",
+      "last_name": "Verma",
+      "email": "sara.verma73@hrms-demo.com",
+      "department": 3,
+      "salary": "46700.00",
+      "joining_date": "2023-06-22",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 74,
+    "fields": {
+      "employee_id": "EMP0074",
+      "first_name": "Neha",
+      "last_name": "Rao",
+      "email": "neha.rao74@hrms-demo.com",
+      "department": 4,
+      "salary": "71800.00",
+      "joining_date": "2021-06-18",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 75,
+    "fields": {
+      "employee_id": "EMP0075",
+      "first_name": "Arjun",
+      "last_name": "Das",
+      "email": "arjun.das75@hrms-demo.com",
+      "department": 5,
+      "salary": "111000.00",
+      "joining_date": "2021-06-27",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 76,
+    "fields": {
+      "employee_id": "EMP0076",
+      "first_name": "Kabir",
+      "last_name": "Bhat",
+      "email": "kabir.bhat76@hrms-demo.com",
+      "department": 6,
+      "salary": "94700.00",
+      "joining_date": "2022-07-25",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 77,
+    "fields": {
+      "employee_id": "EMP0077",
+      "first_name": "Aditi",
+      "last_name": "Sharma",
+      "email": "aditi.sharma77@hrms-demo.com",
+      "department": 7,
+      "salary": "145300.00",
+      "joining_date": "2022-07-27",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 78,
+    "fields": {
+      "employee_id": "EMP0078",
+      "first_name": "Diya",
+      "last_name": "Gupta",
+      "email": "diya.gupta78@hrms-demo.com",
+      "department": 8,
+      "salary": "73600.00",
+      "joining_date": "2023-01-06",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 79,
+    "fields": {
+      "employee_id": "EMP0079",
+      "first_name": "Dev",
+      "last_name": "Chopra",
+      "email": "dev.chopra79@hrms-demo.com",
+      "department": 9,
+      "salary": "101400.00",
+      "joining_date": "2020-09-28",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 80,
+    "fields": {
+      "employee_id": "EMP0080",
+      "first_name": "Aditi",
+      "last_name": "Das",
+      "email": "aditi.das80@hrms-demo.com",
+      "department": 10,
+      "salary": "88300.00",
+      "joining_date": "2022-01-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 81,
+    "fields": {
+      "employee_id": "EMP0081",
+      "first_name": "Meera",
+      "last_name": "Singh",
+      "email": "meera.singh81@hrms-demo.com",
+      "department": 1,
+      "salary": "91900.00",
+      "joining_date": "2023-01-17",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 82,
+    "fields": {
+      "employee_id": "EMP0082",
+      "first_name": "Zoe",
+      "last_name": "Sharma",
+      "email": "zoe.sharma82@hrms-demo.com",
+      "department": 2,
+      "salary": "143500.00",
+      "joining_date": "2023-09-29",
+      "is_manager": true,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 83,
+    "fields": {
+      "employee_id": "EMP0083",
+      "first_name": "Anaya",
+      "last_name": "Iyer",
+      "email": "anaya.iyer83@hrms-demo.com",
+      "department": 3,
+      "salary": "84100.00",
+      "joining_date": "2020-10-02",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 84,
+    "fields": {
+      "employee_id": "EMP0084",
+      "first_name": "Diya",
+      "last_name": "Iyer",
+      "email": "diya.iyer84@hrms-demo.com",
+      "department": 4,
+      "salary": "61800.00",
+      "joining_date": "2023-02-07",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 85,
+    "fields": {
+      "employee_id": "EMP0085",
+      "first_name": "Ishaan",
+      "last_name": "Bhat",
+      "email": "ishaan.bhat85@hrms-demo.com",
+      "department": 5,
+      "salary": "73100.00",
+      "joining_date": "2023-05-23",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 86,
+    "fields": {
+      "employee_id": "EMP0086",
+      "first_name": "Arjun",
+      "last_name": "Nair",
+      "email": "arjun.nair86@hrms-demo.com",
+      "department": 6,
+      "salary": "84000.00",
+      "joining_date": "2023-07-22",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 87,
+    "fields": {
+      "employee_id": "EMP0087",
+      "first_name": "Dev",
+      "last_name": "Mehta",
+      "email": "dev.mehta87@hrms-demo.com",
+      "department": 7,
+      "salary": "40400.00",
+      "joining_date": "2021-05-29",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 88,
+    "fields": {
+      "employee_id": "EMP0088",
+      "first_name": "Aditi",
+      "last_name": "Kapoor",
+      "email": "aditi.kapoor88@hrms-demo.com",
+      "department": 8,
+      "salary": "39000.00",
+      "joining_date": "2021-07-20",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 89,
+    "fields": {
+      "employee_id": "EMP0089",
+      "first_name": "Aarav",
+      "last_name": "Rao",
+      "email": "aarav.rao89@hrms-demo.com",
+      "department": 9,
+      "salary": "83600.00",
+      "joining_date": "2020-09-24",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 90,
+    "fields": {
+      "employee_id": "EMP0090",
+      "first_name": "Meera",
+      "last_name": "Singh",
+      "email": "meera.singh90@hrms-demo.com",
+      "department": 10,
+      "salary": "117500.00",
+      "joining_date": "2023-02-03",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 91,
+    "fields": {
+      "employee_id": "EMP0091",
+      "first_name": "Tara",
+      "last_name": "Sharma",
+      "email": "tara.sharma91@hrms-demo.com",
+      "department": 1,
+      "salary": "45400.00",
+      "joining_date": "2020-08-17",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 92,
+    "fields": {
+      "employee_id": "EMP0092",
+      "first_name": "Kabir",
+      "last_name": "Verma",
+      "email": "kabir.verma92@hrms-demo.com",
+      "department": 2,
+      "salary": "149200.00",
+      "joining_date": "2022-01-26",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 93,
+    "fields": {
+      "employee_id": "EMP0093",
+      "first_name": "Tara",
+      "last_name": "Khan",
+      "email": "tara.khan93@hrms-demo.com",
+      "department": 3,
+      "salary": "56100.00",
+      "joining_date": "2022-05-30",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 94,
+    "fields": {
+      "employee_id": "EMP0094",
+      "first_name": "Vivaan",
+      "last_name": "Bhat",
+      "email": "vivaan.bhat94@hrms-demo.com",
+      "department": 4,
+      "salary": "38100.00",
+      "joining_date": "2022-01-16",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 95,
+    "fields": {
+      "employee_id": "EMP0095",
+      "first_name": "Priya",
+      "last_name": "Nair",
+      "email": "priya.nair95@hrms-demo.com",
+      "department": 5,
+      "salary": "81100.00",
+      "joining_date": "2023-10-28",
+      "is_manager": true,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 96,
+    "fields": {
+      "employee_id": "EMP0096",
+      "first_name": "Diya",
+      "last_name": "Menon",
+      "email": "diya.menon96@hrms-demo.com",
+      "department": 6,
+      "salary": "113200.00",
+      "joining_date": "2023-02-20",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 97,
+    "fields": {
+      "employee_id": "EMP0097",
+      "first_name": "Zoe",
+      "last_name": "Khan",
+      "email": "zoe.khan97@hrms-demo.com",
+      "department": 7,
+      "salary": "63200.00",
+      "joining_date": "2021-04-29",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 98,
+    "fields": {
+      "employee_id": "EMP0098",
+      "first_name": "Meera",
+      "last_name": "Kapoor",
+      "email": "meera.kapoor98@hrms-demo.com",
+      "department": 8,
+      "salary": "66700.00",
+      "joining_date": "2020-02-20",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 99,
+    "fields": {
+      "employee_id": "EMP0099",
+      "first_name": "Arjun",
+      "last_name": "Kapoor",
+      "email": "arjun.kapoor99@hrms-demo.com",
+      "department": 9,
+      "salary": "80800.00",
+      "joining_date": "2023-10-03",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "employees.employee",
+    "pk": 100,
+    "fields": {
+      "employee_id": "EMP0100",
+      "first_name": "Ishaan",
+      "last_name": "Reddy",
+      "email": "ishaan.reddy100@hrms-demo.com",
+      "department": 10,
+      "salary": "108300.00",
+      "joining_date": "2020-08-09",
+      "is_manager": false,
+      "is_active": true,
+      "created_at": "2023-01-01T09:00:00Z",
+      "updated_at": "2023-01-01T09:00:00Z"
+    }
+  }
+]

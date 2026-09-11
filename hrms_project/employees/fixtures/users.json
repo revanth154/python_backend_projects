@@ -1,0 +1,50 @@
+[
+  {
+    "model": "accounts.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$dummy$notarealhash",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "System",
+      "last_name": "Admin",
+      "email": "admin@hrms-demo.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2023-01-01T09:00:00Z",
+      "role": "ADMIN"
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$dummy$notarealhash",
+      "is_superuser": false,
+      "username": "hr_manager",
+      "first_name": "HR",
+      "last_name": "Manager",
+      "email": "hr@hrms-demo.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2023-01-01T09:00:00Z",
+      "role": "HR"
+    }
+  },
+  {
+    "model": "accounts.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$dummy$notarealhash",
+      "is_superuser": false,
+      "username": "employee_demo",
+      "first_name": "Demo",
+      "last_name": "Employee",
+      "email": "demo.employee@hrms-demo.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2023-01-01T09:00:00Z",
+      "role": "EMPLOYEE"
+    }
+  }
+]

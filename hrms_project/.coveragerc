@@ -1,0 +1,14 @@
+[run]
+source = accounts,employees,documents,reports
+omit =
+    */migrations/*
+    */tests/*
+    manage.py
+    hrms/wsgi.py
+    hrms/asgi.py
+    generate_fixtures.py
+
+[report]
+show_missing = True
+skip_covered = False
+fail_under = 85

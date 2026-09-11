@@ -1,0 +1,5 @@
+# No external dependencies required for these modules; they use only
+# the Python standard library. Add Django here if wiring into a real
+# project, e.g.:
+# Django>=4.2,<5.1
+pytest>=7.0
